@@ -59,15 +59,15 @@ function TestimonialCardBody({ item, ratingLabel, googleBadge, accent, featured 
   return (
     <>
       <div>
-        <div className="mb-4 flex items-center justify-between">
-          <Stars label={ratingLabel} />
-          <span className="rounded-full border border-white/10 px-2.5 py-1 text-[10px] font-medium uppercase tracking-widest text-white/45">
+        <div className="mb-4 flex items-center">
+          {item.showRating !== false && <Stars label={ratingLabel} />}
+          <span className="ml-auto rounded-full border border-white/10 px-2.5 py-1 text-[10px] font-medium uppercase tracking-widest text-white/45">
             {googleBadge}
           </span>
         </div>
         <blockquote
           className={cn(
-            "font-light leading-relaxed text-white/72",
+            "font-light leading-relaxed whitespace-pre-line text-white/72",
             featured ? "text-base md:text-lg md:max-w-xl" : "text-sm md:text-base",
           )}
         >
@@ -76,7 +76,18 @@ function TestimonialCardBody({ item, ratingLabel, googleBadge, accent, featured 
       </div>
       <figcaption className="mt-6 flex items-center gap-3">
         <Avatar author={item.author} accent={accent} />
-        <span className="text-sm font-medium text-white">{item.author}</span>
+        {item.profileUrl ? (
+          <a
+            href={item.profileUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm font-medium text-white underline decoration-white/40 underline-offset-4 hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent"
+          >
+            {item.author}
+          </a>
+        ) : (
+          <span className="text-sm font-medium text-white">{item.author}</span>
+        )}
       </figcaption>
     </>
   );
@@ -201,7 +212,7 @@ const TestimonialsSection = () => {
 
         <div className="mx-auto mt-14 hidden max-w-4xl gap-5 sm:grid sm:grid-cols-2">
           {items.map((item, i) => {
-            const featured = i === 0;
+            const featured = i === 0 || (i === items.length - 1 && items.length % 2 === 0);
             return (
               <motion.figure
                 key={item.author}
