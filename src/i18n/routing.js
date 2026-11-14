@@ -8,6 +8,8 @@ export const routing = defineRouting({
   defaultLocale: 'es',
 
   localePrefix: 'always',
+  // Page metadata and the sitemap publish alternates for real pages only.
+  alternateLinks: false,
 
   pathnames: {
     '/': '/',
@@ -31,6 +33,11 @@ export const routing = defineRouting({
       es: '/contacto',
       en: '/contact'
     },
+    '/privacidad': {
+      es: '/privacidad',
+      en: '/privacy'
+    },
+    '/nueva-home': '/nueva-home',
     '/villa-carlos-paz': '/villa-carlos-paz',
     '/cordoba': '/cordoba'
   },

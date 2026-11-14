@@ -10,9 +10,8 @@ export default function SmoothScroll({ children }) {
   const pathname = usePathname();
 
   useEffect(() => {
-    const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const isCoarsePointer = window.matchMedia("(pointer: coarse)").matches;
-    if (prefersReduced || isCoarsePointer) return;
+    if (isCoarsePointer) return;
 
     isSmoothScrollActive.current = true;
 

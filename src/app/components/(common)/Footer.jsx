@@ -217,6 +217,9 @@ const Footer = async () => {
       <div className="border-t border-white/8 px-4 py-4 md:px-6 lg:px-10 xl:px-24">
         <div className="mx-auto max-w-screen-2xl flex flex-col gap-1 md:flex-row md:items-center md:justify-between">
           <p className="text-[11px] text-white/25">{t("copyright")}</p>
+          <Link href="/privacidad" className="w-fit text-xs text-white/65 underline underline-offset-4 hover:text-primary1">
+            {t("privacy")}
+          </Link>
           <p className="text-[11px] text-white/20">{t("legalNote")}</p>
         </div>
       </div>

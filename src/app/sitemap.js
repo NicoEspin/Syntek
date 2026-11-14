@@ -5,7 +5,7 @@ import { routing } from "@/i18n/routing";
 import { getCanonicalUrl, getLanguageAlternates } from "@/lib/seo";
 
 const staticRoutes = {
-  home: "2026-04-09T20:36:11.080Z",
+  home: "2026-11-13",
   projects: "2026-04-09T20:36:11.080Z",
   blogs: "2026-06-24T00:00:00.000Z",
   servicesIndex: "2026-05-26T00:00:00.000Z",
@@ -77,6 +77,11 @@ export default function sitemap() {
       alternates: {
         languages: getLanguageAlternates("/contacto"),
       },
+    });
+
+    routes.push({
+      url: getCanonicalUrl(locale, "/privacidad"),
+      alternates: { languages: getLanguageAlternates("/privacidad") },
     });
 
     routes.push({

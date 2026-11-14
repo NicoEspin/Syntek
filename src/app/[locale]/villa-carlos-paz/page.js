@@ -12,6 +12,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqPageJsonLd,
   buildGraphJsonLd,
+  buildOrganizationJsonLd,
   buildVillaCarlosPazJsonLd,
 } from "@/lib/jsonLd";
 
@@ -73,6 +74,7 @@ export default async function VillaCarlosPazPage({ params }) {
   const faqs = faqTranslations.raw("items");
 
   const structuredData = buildGraphJsonLd([
+    buildOrganizationJsonLd(),
     buildVillaCarlosPazJsonLd({
       locale,
       url: getCanonicalUrl(locale, "/villa-carlos-paz"),

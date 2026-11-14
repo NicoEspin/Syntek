@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "test": "node --test",
+    "test:http": "node --test tests/site.http.mjs"
   },
   "dependencies": {
     "@emailjs/browser": "4.4.1",

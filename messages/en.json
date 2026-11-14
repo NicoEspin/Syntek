@@ -1,4 +1,52 @@
 {
+  "Discovery": {
+    "title": "Web Development, Software & Automation | Synttek",
+    "description": "Synttek is a technology agency in Córdoba, Argentina. We build websites, landing pages, online stores, custom software, automations and AI agents.",
+    "services": "Services",
+    "projects": "Featured projects",
+    "allProjects": "See all projects",
+    "useCasesTitle": "What we can build",
+    "useCases": [
+      "A professional website that presents a business and collects inquiries.",
+      "A landing page that captures leads from a campaign.",
+      "An online store with a product catalog and checkout flow.",
+      "An internal system that manages operations and centralizes information.",
+      "An automation that routes inquiries, sends notifications or reduces manual work.",
+      "An AI agent connected to business workflows to answer, qualify or route inquiries."
+    ],
+    "contact": "Contact",
+    "consultation": "Tell us what you need to solve, how the process works today and what tools your team uses.",
+    "missingTitle": "Page not found",
+    "missingBody": "The requested address does not point to a published page. You can return to the homepage or browse the site guide to find services, projects and contact details.",
+    "home": "Home",
+    "unacceptable": "The requested format is unavailable for this page."
+  },
+  "Privacy": {
+    "title": "Privacy policy",
+    "description": "What information Synttek receives when you use the website or send an inquiry, and how to ask about your personal data.",
+    "sections": [
+      {
+        "title": "Information you share when you contact us",
+        "body": "The contact form asks for your name, phone number and the goal of your inquiry. You can also include a message about your project. When you contact us by email or WhatsApp, we receive the contact details displayed by that channel and the contents of your message."
+      },
+      {
+        "title": "How we use the information",
+        "body": "We use this information to understand your request, respond, assess the scope of the project and follow up on the conversation. Share only the information needed for your inquiry. Avoid including passwords, payment details or sensitive information."
+      },
+      {
+        "title": "Services involved",
+        "body": "The form sends the information through EmailJS to Synttek’s business email address. If you use the website chat, the conversation history and inquiry details are sent to the assistant’s server to generate responses and, when appropriate, prepare a summary for WhatsApp. If you open the WhatsApp link, that service handles the conversation under its own terms. Vercel hosts the site and processes requests needed to deliver it."
+      },
+      {
+        "title": "Tags and site preferences",
+        "body": "The site loads Google Tag Manager to manage measurement tags. It may also set the NEXT_LOCALE cookie to record your selected language. Any data collected by other tags depends on the container configuration."
+      },
+      {
+        "title": "Questions about your personal data",
+        "body": "Email the business address below to ask about your personal data or request access, correction or deletion. Include the channel you used and the approximate date of your inquiry so we can identify it."
+      }
+    ]
+  },
   "NewHome": {
     "metadata": {
       "title": "New experience",
@@ -609,6 +657,7 @@
     "cta": "Enhance your brand with"
   },
   "Footer": {
+    "privacy": "Privacy policy",
     "eyebrow": "Editorial close",
     "brandLabel": "Web development and automation agency",
     "title": "Your business already sells. Let's put",

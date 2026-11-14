@@ -186,11 +186,3 @@ export const getPathWithoutLocale = (pathname = "/") => {
 
   return normalizePath(segments.join("/"));
 };
-
-export const getHreflangLinkHeader = (path = "") =>
-  Object.entries(getLanguageAlternates(path))
-    .map(
-      ([locale, href]) =>
-        `<${href}>; rel="alternate"; hreflang="${locale}"`,
-    )
-    .join(", ");

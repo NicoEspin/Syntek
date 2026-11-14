@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-const DESKTOP_MOTION_QUERY = "(min-width: 768px) and (pointer: fine) and (prefers-reduced-motion: no-preference)";
+const DESKTOP_MOTION_QUERY = "(min-width: 768px) and (pointer: fine)";
 const ENTRANCE_SETTLE_DELAY = 1900;
 
 function readBeamStage(stage) {

@@ -7,7 +7,7 @@ import { routing } from "@/i18n/routing";
 import { getTranslations } from "next-intl/server";
 import { SITE_NAME, SITE_ORIGIN } from "@/lib/site";
 import { getCanonicalUrl, getLanguageAlternates } from "@/lib/seo";
-import { buildArticleJsonLd, buildBreadcrumbJsonLd, buildGraphJsonLd } from "@/lib/jsonLd";
+import { buildArticleJsonLd, buildBreadcrumbJsonLd, buildGraphJsonLd, buildOrganizationJsonLd } from "@/lib/jsonLd";
 
 import { blogPosts, getBlogPostBySlug, getRelatedBlogPosts } from "@/data/blogPosts";
 
@@ -78,6 +78,7 @@ export default async function BlogPostPage({ params }) {
   const t = await getTranslations({ locale, namespace: "BlogPage" });
 
   const postSchema = buildGraphJsonLd([
+    buildOrganizationJsonLd(),
     buildArticleJsonLd({
       title: post.title,
       description: post.excerpt,

@@ -12,6 +12,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqPageJsonLd,
   buildGraphJsonLd,
+  buildOrganizationJsonLd,
   buildServiceJsonLd,
 } from "@/lib/jsonLd";
 import { getProjects } from "@/data/projects";
@@ -97,6 +98,7 @@ export default async function ServicePage({ params }) {
   const canonicalUrl = getCanonicalUrl(locale, path);
 
   const structuredData = buildGraphJsonLd([
+    buildOrganizationJsonLd(),
     buildServiceJsonLd({
       name: service.shortLabel,
       title: service.title,

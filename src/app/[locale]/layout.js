@@ -45,11 +45,6 @@ export const metadata = {
   description:
     "Agencia digital de Córdoba especializada en desarrollo web, software a medida, diseño y soluciones con inteligencia artificial.",
 
-  robots: {
-    index: true,
-    follow: true,
-  },
-
   icons: {
     icon: [
       {

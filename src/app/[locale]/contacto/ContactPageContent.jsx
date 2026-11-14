@@ -23,7 +23,7 @@ export default function ContactPageContent({ locale }) {
     <main className="overflow-hidden bg-[#0a0a0a] text-white">
   
 
-      <Contact />
+      <Contact pageHeading />
 
       <section className="px-4 pb-28 pt-4 md:px-5 lg:px-10 xl:px-24">
         <div className="mx-auto max-w-screen-2xl">
@@ -53,9 +53,9 @@ export default function ContactPageContent({ locale }) {
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <div className="mt-4 h-px w-12 bg-gradient-to-r from-[#A1E233]/40 to-transparent" />
-                <h3 className="mt-5 text-[1.7rem] font-semibold leading-[1.02] tracking-tight text-white">
+                <h2 className="mt-5 text-[1.7rem] font-semibold leading-[1.02] tracking-tight text-white">
                   {card.title}
-                </h3>
+                </h2>
                 <p className="mt-4 text-sm leading-relaxed text-white/52 md:text-base">
                   {card.body}
                 </p>

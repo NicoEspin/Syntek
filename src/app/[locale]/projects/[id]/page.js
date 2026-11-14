@@ -8,7 +8,7 @@ import { getTranslations } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { SITE_NAME, SITE_ORIGIN } from "@/lib/site";
 import { getCanonicalUrl, getLanguageAlternates } from "@/lib/seo";
-import { buildCreativeWorkJsonLd, buildGraphJsonLd } from "@/lib/jsonLd";
+import { buildCreativeWorkJsonLd, buildGraphJsonLd, buildOrganizationJsonLd } from "@/lib/jsonLd";
 
 import { getBlogPostBySlug } from "@/data/blogPosts";
 import { getProjectById, getProjects, projects } from "@/data/projects";
@@ -94,6 +94,7 @@ export default async function ProjectPage({ params }) {
   const projectUrl = getCanonicalUrl(locale, `/projects/${project.id}`);
 
   const projectSchema = buildGraphJsonLd([
+    buildOrganizationJsonLd(),
     buildCreativeWorkJsonLd({
       name: project.title,
       description:

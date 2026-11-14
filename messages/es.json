@@ -1,4 +1,52 @@
 {
+  "Discovery": {
+    "title": "Desarrollo web, software y automatización | Synttek",
+    "description": "Synttek es una agencia tecnológica de Córdoba. Creamos sitios web, landing pages, tiendas online, software a medida, automatizaciones y agentes de IA.",
+    "services": "Servicios",
+    "projects": "Proyectos destacados",
+    "allProjects": "Ver todos los proyectos",
+    "useCasesTitle": "Qué podemos construir",
+    "useCases": [
+      "Un sitio profesional para presentar una empresa y recibir consultas.",
+      "Una landing page para captar oportunidades de una campaña.",
+      "Una tienda online con catálogo y flujo de compra.",
+      "Un sistema interno para gestionar operaciones y centralizar información.",
+      "Una automatización para distribuir consultas, enviar avisos o reducir la carga manual.",
+      "Un agente de IA conectado a los procesos del negocio para responder, calificar o derivar consultas."
+    ],
+    "contact": "Contacto",
+    "consultation": "Contanos qué necesitás resolver, cómo funciona hoy el proceso y qué herramientas usa tu equipo.",
+    "missingTitle": "Página no encontrada",
+    "missingBody": "La dirección solicitada no corresponde a una página publicada. Podés volver al inicio o consultar la guía del sitio para encontrar servicios, proyectos y contacto.",
+    "home": "Inicio",
+    "unacceptable": "El formato solicitado no está disponible para esta página."
+  },
+  "Privacy": {
+    "title": "Política de privacidad",
+    "description": "Qué datos recibe Synttek cuando usás el sitio o enviás una consulta y cómo comunicarte para solicitar información sobre tus datos personales.",
+    "sections": [
+      {
+        "title": "Datos que compartís al consultar",
+        "body": "El formulario de contacto solicita tu nombre, teléfono y el objetivo de tu consulta. Podés agregar un mensaje con detalles sobre el proyecto. Si nos escribís por correo o WhatsApp, recibimos los datos de contacto que muestra ese canal y el contenido de tu mensaje."
+      },
+      {
+        "title": "Para qué usamos los datos",
+        "body": "Usamos esos datos para entender tu solicitud, responderte, evaluar el alcance del proyecto y dar seguimiento a la conversación. Compartí únicamente la información necesaria para la consulta. Evitá incluir contraseñas, datos de pago o información sensible."
+      },
+      {
+        "title": "Servicios que intervienen",
+        "body": "El formulario envía los datos mediante EmailJS al correo comercial de Synttek. Si usás el chat del sitio, el historial de la conversación y los datos de la consulta se envían al servidor del asistente para generar respuestas y preparar, cuando corresponde, un resumen para WhatsApp. Si abrís el enlace de WhatsApp, ese servicio gestiona la conversación según sus propias condiciones. Vercel aloja el sitio y procesa las solicitudes necesarias para entregarlo."
+      },
+      {
+        "title": "Etiquetas y preferencias del sitio",
+        "body": "El sitio carga Google Tag Manager, que permite gestionar etiquetas de medición. El sitio también puede guardar la cookie NEXT_LOCALE para registrar el idioma seleccionado. Los datos que pueden recopilar otras etiquetas dependen de la configuración del contenedor."
+      },
+      {
+        "title": "Consultas sobre tus datos personales",
+        "body": "Podés escribir al correo comercial publicado abajo para pedir información sobre tus datos o solicitar acceso, corrección o eliminación. Indicá el canal y la fecha aproximada de tu consulta para ayudarnos a identificarla."
+      }
+    ]
+  },
   "NewHome": {
     "metadata": {
       "title": "Nueva experiencia",
@@ -742,6 +790,7 @@
     "cta": "Potencia tu marca con"
   },
   "Footer": {
+    "privacy": "Política de privacidad",
     "eyebrow": "Cierre editorial",
     "brandLabel": "Agencia de desarrollo y automatizaciones",
     "title": "Tu negocio ya vende. Ordenemos",

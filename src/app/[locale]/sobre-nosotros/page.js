@@ -1,4 +1,5 @@
 import dynamic from "next/dynamic";
+import { getTranslations } from "next-intl/server";
 import Footer from "@/app/components/(common)/Footer";
 import Navbar from "@/app/components/(common)/Navbar";
 import ScopedIntlProvider from "@/app/components/ScopedIntlProvider";
@@ -6,20 +7,10 @@ import JsonLd from "@/components/JsonLd";
 import AboutHero from "@/app/sections/about/AboutHero";
 import { getCanonicalUrl, getLanguageAlternates } from "@/lib/seo";
 import {
-  SITE_CANONICAL_HOME_URL,
   SITE_NAME,
   SITE_ORIGIN,
 } from "@/lib/site";
-import {
-  BUSINESS_EMAIL,
-  BUSINESS_LOCATION,
-  FACEBOOK_URL,
-  GOOGLE_MAPS_URL,
-  INSTAGRAM_URL,
-  LINKEDIN_URL,
-  SORTLIST_URL,
-} from "@/lib/business";
-import { buildBreadcrumbJsonLd, buildGraphJsonLd } from "@/lib/jsonLd";
+import { buildBreadcrumbJsonLd, buildGraphJsonLd, buildOrganizationJsonLd } from "@/lib/jsonLd";
 
 const FloatingWidgets = dynamic(() => import("@/app/components/FloatingWidgets"));
 const GrowthSystem = dynamic(() => import("@/app/sections/about/GrowthSystem"));
@@ -76,37 +67,17 @@ export async function generateMetadata({ params }) {
 export default async function AboutPage({ params }) {
   const { locale } = await params;
   const isEs = locale === "es";
+  const t = await getTranslations({ locale, namespace: "Discovery" });
 
   const structuredData = buildGraphJsonLd([
     {
-      "@type": ["Organization", "ProfessionalService"],
-      name: SITE_NAME,
+      ...buildOrganizationJsonLd(t("description")),
       foundingDate: "2025",
-      description: isEs
-        ? "Agencia boutique de desarrollo web, diseño y automatizaciones fundada en Villa Carlos Paz, Córdoba, Argentina."
-        : "Boutique web development, design and automation agency founded in Villa Carlos Paz, Córdoba, Argentina.",
-      url: SITE_CANONICAL_HOME_URL,
-      email: BUSINESS_EMAIL,
-      areaServed: [
-        { "@type": "City", name: "Villa Carlos Paz" },
-        { "@type": "State", name: BUSINESS_LOCATION.region },
-        { "@type": "Country", name: "Argentina" },
-      ],
       numberOfEmployees: { "@type": "QuantitativeValue", value: 2 },
-      knowsAbout: [
-        "Desarrollo web con Next.js y React",
-        "Landing pages de alta conversión",
-        "Automatizaciones con n8n",
-        "Agentes de inteligencia artificial para negocios",
-        "Ecommerce",
-        "Branding digital",
-        "Software a medida",
-      ],
       employee: [
         { "@type": "Person", name: "Nicolás Espín", jobTitle: "Fundador, Desarrollo y Estrategia" },
         { "@type": "Person", name: "Antto Cattalano", jobTitle: "Diseño y Contenido" },
       ],
-      sameAs: [INSTAGRAM_URL, FACEBOOK_URL, LINKEDIN_URL, GOOGLE_MAPS_URL, SORTLIST_URL],
     },
     buildBreadcrumbJsonLd([
       { name: SITE_NAME, item: getCanonicalUrl(locale) },

@@ -18,10 +18,8 @@ import {
 } from "@/lib/site";
 import { getCanonicalUrl, getLanguageAlternates } from "@/lib/seo";
 import {
-  buildAggregateRatingReviewJsonLd,
   buildFaqPageJsonLd,
   buildGraphJsonLd,
-  buildLocalBusinessJsonLd,
   buildOfferCatalogJsonLd,
   buildOrganizationJsonLd,
   buildWebsiteJsonLd,
@@ -41,12 +39,9 @@ const Contact = dynamic(() => import("@/app/sections/Contact"));
 export async function generateMetadata({ params }) {
   const { locale } = await params;
   const isEs = locale === "es";
-  const title = isEs
-    ? "Synttek | Desarrollo Web, Software y Automatizaciones"
-    : "Web development, software and automation agency in Cordoba";
-  const description = isEs
-    ? "Creamos sitios web, software a medida, ecommerce y automatizaciones para marcas, pymes y negocios que quieren crecer con tecnología."
-    : "At Synttek we build websites, custom software, ecommerce and automations for brands and companies that want to grow with technology.";
+  const t = await getTranslations({ locale, namespace: "Discovery" });
+  const title = t("title");
+  const description = t("description");
 
   return {
     title: { absolute: title },
@@ -84,7 +79,10 @@ export async function generateMetadata({ params }) {
 
 export default async function Home({ params }) {
   const { locale } = await params;
-  const faqTranslations = await getTranslations({ locale, namespace: "HomeV2.faq" });
+  const [faqTranslations, discovery] = await Promise.all([
+    getTranslations({ locale, namespace: "HomeV2.faq" }),
+    getTranslations({ locale, namespace: "Discovery" }),
+  ]);
   const faqs = faqTranslations.raw("items");
 
   const offerServices = getPrimaryServices(locale).map((service) => ({
@@ -95,11 +93,9 @@ export default async function Home({ params }) {
 
   const structuredData = buildGraphJsonLd([
     {
-      ...buildOrganizationJsonLd(),
-      ...buildAggregateRatingReviewJsonLd(),
+      ...buildOrganizationJsonLd(discovery("description")),
       ...buildOfferCatalogJsonLd(offerServices),
     },
-    buildLocalBusinessJsonLd(),
     buildWebsiteJsonLd({ locale, url: getCanonicalUrl(locale) }),
     buildFaqPageJsonLd(faqs),
   ]);

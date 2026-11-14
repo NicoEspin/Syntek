@@ -517,8 +517,8 @@ const serviceEntries = [
       "Automations for businesses that need to save time and respond better",
     ),
     description: localizedText(
-      "Diseñamos flujos para conectar herramientas, responder consultas, ordenar leads, disparar avisos y reducir tareas manuales sin meter complejidad inútil.",
-      "We design flows that connect tools, respond to inquiries, organize leads, trigger notifications and reduce manual work without adding useless complexity.",
+      "Conectamos herramientas para ordenar consultas, enviar avisos y reducir tareas manuales. Cuando el proceso lo necesita, integramos agentes de IA para responder, calificar o derivar consultas.",
+      "We connect tools to organize inquiries, send notifications and reduce manual work. Where the workflow calls for it, we integrate AI agents to answer, qualify or route inquiries.",
     ),
     metaTitle: localizedText(
       "Automatizaciones para negocios y equipos | Synttek",

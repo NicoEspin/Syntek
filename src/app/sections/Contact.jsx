@@ -201,7 +201,8 @@ function StepIndicator({ steps, current }) {
 }
 
 // ─── Componente principal ─────────────────────────────────────────────────────
-const Contact = () => {
+const Contact = ({ pageHeading = false }) => {
+  const Heading = pageHeading ? motion.h1 : motion.h2;
   const t = useTranslations("Contact");
   const shouldReduceMotion = useReducedMotion();
 
@@ -439,7 +440,7 @@ const Contact = () => {
           {/* Headline principal encima del número */}
           <div className="-mt-[clamp(3.5rem,12vw,13rem)]">
             <div className="overflow-hidden">
-              <motion.h2
+              <Heading
                 id="contact-heading"
                 initial={{ y: "110%" }}
                 animate={isHeaderInView ? { y: 0 } : {}}
@@ -448,7 +449,7 @@ const Contact = () => {
               >
                 <span className="block">{t("headline-line1")}</span>{" "}
                 <span className="block text-accent">{t("headline-line2")}</span>
-              </motion.h2>
+              </Heading>
             </div>
           </div>
 

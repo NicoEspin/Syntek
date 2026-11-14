@@ -1,6 +1,6 @@
 # Synttek - Full Context
 
-> Synttek es una agencia digital argentina con base en Villa Carlos Paz, Córdoba, especializada en desarrollo web, landing pages, software a medida, ecommerce, automatizaciones con IA, branding y diseño digital.
+> Synttek es una agencia tecnológica de Villa Carlos Paz, Córdoba, Argentina. Desarrolla sitios web, landing pages, tiendas online, software a medida, automatizaciones y agentes de IA.
 
 Synttek ayuda a empresas, pymes, marcas, emprendimientos y negocios a crear productos y activos digitales que mejoran su presencia online, generan oportunidades comerciales, facilitan la venta y reducen tareas manuales.
 
@@ -288,5 +288,3 @@ https://www.synttek.com/es/projects
 - Formulario de contacto: https://www.synttek.com/es/contacto
 - Instagram: https://www.instagram.com/synttek/
 - LinkedIn: https://www.linkedin.com/company/synttek/
-
-El email corporativo contacto@synttek.com está previsto para reemplazar synttek@gmail.com cuando su configuración esté completada.

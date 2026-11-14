@@ -13,6 +13,7 @@ import {
   buildCordobaJsonLd,
   buildFaqPageJsonLd,
   buildGraphJsonLd,
+  buildOrganizationJsonLd,
 } from "@/lib/jsonLd";
 
 const FloatingWidgets = dynamic(() => import("@/app/components/FloatingWidgets"));
@@ -73,6 +74,7 @@ export default async function CordobaPage({ params }) {
   const faqs = faqTranslations.raw("items");
 
   const structuredData = buildGraphJsonLd([
+    buildOrganizationJsonLd(),
     buildCordobaJsonLd({
       locale,
       url: getCanonicalUrl(locale, "/cordoba"),

@@ -12,7 +12,7 @@ import {
   buildCollectionPageJsonLd,
   buildGraphJsonLd,
   buildOrganizationJsonLd,
-  buildProfessionalServiceJsonLd,
+  buildServiceJsonLd,
 } from "@/lib/jsonLd";
 
 import ServicesPageContent from "./ServicesPageContent";
@@ -75,15 +75,14 @@ export default async function ServicesPage({ params }) {
         locale === "es"
           ? "Hub comercial de servicios de Synttek."
           : "Commercial services hub for Synttek.",
-      items: services.map((service) => ({
-        "@type": "Service",
+      items: services.map((service) => buildServiceJsonLd({
         name: service.shortLabel,
-        serviceType: service.title,
+        title: service.title,
+        description: service.description,
         url: getCanonicalUrl(locale, `/servicios/${service.slug}`),
       })),
     }),
     buildOrganizationJsonLd(),
-    buildProfessionalServiceJsonLd(),
     buildBreadcrumbJsonLd([
       { name: SITE_NAME, item: getCanonicalUrl(locale) },
       {
