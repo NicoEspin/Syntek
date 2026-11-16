@@ -53,7 +53,7 @@ const code = (es, en) => ({ type: "code", code: localizedText(es, en) });
 const serviceLink = (slug, es, en) => ({
   type: "serviceLink",
   slug,
-  label: localizedText(es, en),
+  ...(es && { label: localizedText(es, en) }),
 });
 const callout = (eyebrowEs, eyebrowEn, titleEs, titleEn, textEs, textEn) => ({
   type: "callout",
@@ -587,6 +587,7 @@ const postEntries = [
         "Si estás pensando “necesito una web para mi negocio”, escribinos. Te ayudamos a entender qué tipo de página te conviene, qué debería incluir y cuál es la mejor forma de empezar.",
         "If you are thinking “I need a website for my business”, message us. We help you understand what type of website makes sense, what it should include, and the best way to start.",
       ),
+      serviceLink("desarrollo-web"),
     ],
   },
   {

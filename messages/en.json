@@ -804,6 +804,7 @@
       "villaCarlosPaz": {
         "hotel-california": "See our approach for hotels and accommodation in Villa Carlos Paz",
         "cari-turismo": "Back to websites for tourism in Villa Carlos Paz",
+        "constructora-software": "Explore digital solutions for businesses in Villa Carlos Paz",
         "ranch-vcp": "Explore web solutions for food businesses in Villa Carlos Paz",
         "juicy-branding": "See web development for retailers in Villa Carlos Paz",
         "muros-redes": "Learn about digital solutions for companies in Villa Carlos Paz",
@@ -815,6 +816,9 @@
     "detailPageTitle": "{title} | Project built by Synttek"
   },
   "BlogPage": {
+    "serviceLinks": {
+      "desarrollo-web": "Website design for businesses"
+    },
     "backHome": "Back to home",
     "eyebrow": "Blog",
     "headingLine1": "Web development, software, and",
@@ -946,6 +950,8 @@
     "closingEyebrow": "Next step",
     "closingTitle": "If you need to improve your digital presence or your operations, start with the right problem.",
     "closingBody": "Tell us what you need to build, what friction you want to remove and what stage your business is in. From there we can define the smartest path.",
+    "webQuoteBody": "For a quote, tell us what your company does, what you want the website to achieve, and when you would like to launch. If you already have a site, include the link.",
+    "webQuoteCta": "Request a quote",
     "localAreas": {
       "title": "Web development for each local market",
       "description": "If your business operates in Villa Carlos Paz or Córdoba, you can explore the specific approach for each city.",
@@ -1129,9 +1135,9 @@
       ]
     },
     "proof": {
-      "eyebrow": "Real case · Villa Carlos Paz",
-      "title": "<hl>Cari Turismo</hl>: a website designed for WhatsApp inquiries",
-      "description": "A project for a Villa Carlos Paz travel agency, with editorial direction, local SEO and direct WhatsApp contact.",
+      "eyebrow": "Case studies · Villa Carlos Paz",
+      "title": "Websites and software for <hl>Carlos Paz businesses</hl>",
+      "description": "A website for travel inquiries and a system that brings projects, budgets, expenses, and inventory together for a local construction company.",
       "ctaLabel": "View the project"
     },
     "cta": {

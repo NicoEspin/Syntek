@@ -11,7 +11,7 @@ const staticRoutes = {
   servicesIndex: "2026-05-26T00:00:00.000Z",
   about: "2026-05-25T00:00:00.000Z",
   contact: "2026-05-25T00:00:00.000Z",
-  villaCarlosPaz: "2026-05-25T00:00:00.000Z",
+  villaCarlosPaz: "2026-11-16",
   cordoba: "2026-05-25T00:00:00.000Z",
 };
 

@@ -14,7 +14,7 @@ const primaryServiceSlugs = [
 const serviceEntries = [
   {
     slug: "desarrollo-web",
-    updatedAt: "2026-05-25T00:00:00.000Z",
+    updatedAt: "2026-11-16",
     shortLabel: localizedText("Desarrollo Web", "Web Development"),
     eyebrow: localizedText(
       "Presencia digital con criterio técnico",
@@ -29,7 +29,7 @@ const serviceEntries = [
       "We design and build modern websites that turn visits into real opportunities without sacrificing performance, structure or scalability.",
     ),
     metaTitle: localizedText(
-      "Desarrollo web profesional para empresas | Synttek",
+      "Diseño de páginas web para empresas | Synttek",
       "Professional web development for companies | Synttek",
     ),
     metaDescription: localizedText(

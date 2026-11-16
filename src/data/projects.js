@@ -623,6 +623,7 @@ const projectEntries = [
       relatedServiceSlugs: ["software-a-medida", "desarrollo-web"],
       relatedArticleSlugs: [],
     },
+    localLanding: "villa-carlos-paz",
     updatedAt: "2026-08-23T12:00:00.000Z",
   },
   {

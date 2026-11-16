@@ -745,7 +745,7 @@ export default function ServiceDetail({ locale, service, relatedProjects, relate
                 {t("closingTitle")}
               </h2>
               <p className="mt-6 max-w-xl text-sm leading-relaxed text-white/48 md:text-base">
-                {t("closingBody")}
+                {t(service.slug === "desarrollo-web" ? "webQuoteBody" : "closingBody")}
               </p>
             </div>
 
@@ -753,7 +753,7 @@ export default function ServiceDetail({ locale, service, relatedProjects, relate
               href="/contacto"
               className="group inline-flex shrink-0 items-center gap-3 rounded-full bg-primary1 px-7 py-4 text-[11px] font-bold uppercase tracking-[0.22em] text-black transition-all duration-300 hover:bg-[#b7ff1f] hover:shadow-[0_8px_32px_rgba(161,226,51,0.28)]"
             >
-              <span>{t("primaryCta")}</span>
+              <span>{t(service.slug === "desarrollo-web" ? "webQuoteCta" : "primaryCta")}</span>
               <ArrowUpRight className="size-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </Link>
           </div>

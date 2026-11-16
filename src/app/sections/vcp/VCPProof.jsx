@@ -9,16 +9,17 @@ import ProjectCursor from "@/app/components/ProjectCursor";
 import { getProjectById } from "@/data/projects";
 
 const ease = [0.16, 1, 0.3, 1];
+const projectIds = ["cari-turismo", "constructora-software"];
 
 const VCPProof = () => {
   const locale = useLocale();
   const t = useTranslations("VCP.proof");
   const tProjects = useTranslations("Projects");
-  const project = getProjectById("cari-turismo", locale);
+  const projects = projectIds.map((id) => getProjectById(id, locale)).filter(Boolean);
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-5%" });
 
-  if (!project) return null;
+  if (!projects.length) return null;
 
   return (
     <section
@@ -72,13 +73,18 @@ const VCPProof = () => {
           />
         </div>
 
-        <ProjectCard
-          project={project}
-          variant="featured"
-          index={0}
-          locale={locale}
-          titleClassName="text-[#A1E233]"
-        />
+        <div className="space-y-6 md:space-y-8">
+          {projects.map((project, index) => (
+            <ProjectCard
+              key={project.id}
+              project={project}
+              variant="featured"
+              index={index}
+              locale={locale}
+              titleClassName="text-[#A1E233]"
+            />
+          ))}
+        </div>
       </div>
     </section>
   );

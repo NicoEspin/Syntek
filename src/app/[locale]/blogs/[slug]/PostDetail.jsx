@@ -68,7 +68,7 @@ function ArticleServiceLink({ slug, label }) {
   );
 }
 
-function renderBody(body, postTitle) {
+function renderBody(body, postTitle, t) {
   let headingIndex = -1;
 
   return body.map((block, index) => {
@@ -93,7 +93,13 @@ function renderBody(body, postTitle) {
           <ArticleCallout key={index} eyebrow={block.eyebrow} title={block.title} text={block.text} />
         );
       case "serviceLink":
-        return <ArticleServiceLink key={index} slug={block.slug} label={block.label} />;
+        return (
+          <ArticleServiceLink
+            key={index}
+            slug={block.slug}
+            label={block.label || t(`serviceLinks.${block.slug}`)}
+          />
+        );
       case "colorSwatches":
         return <ColorSwatches key={index} items={block.items} className="mb-7" />;
       case "image":
@@ -291,7 +297,7 @@ export default function PostDetail({ post, relatedPosts, locale, shareUrl }) {
             ) : null}
 
             <div className="min-w-0 flex-1">
-              {renderBody(post.body, post.title)}
+              {renderBody(post.body, post.title, t)}
 
               <div className="mt-14 border-t border-white/6 pt-9">
                 {post.tags.length > 0 ? (

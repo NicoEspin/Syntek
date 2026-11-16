@@ -2,6 +2,7 @@ import { NextIntlClientProvider, hasLocale } from "next-intl";
 import { setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import Script from "next/script";
+import ContactAnalytics from "@/app/components/ContactAnalytics";
 import { routing } from "@/i18n/routing";
 import {
   SITE_NAME,
@@ -143,6 +144,7 @@ export default async function LocaleLayout({ children, params }) {
           <SmoothScroll>{children}</SmoothScroll>
         </NextIntlClientProvider>
         <CustomCursor />
+        <ContactAnalytics />
       </body>
     </html>
   );

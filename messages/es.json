@@ -937,6 +937,7 @@
       "villaCarlosPaz": {
         "hotel-california": "Conocé nuestro enfoque para hoteles y alojamientos en Villa Carlos Paz",
         "cari-turismo": "Volver a páginas web para turismo en Villa Carlos Paz",
+        "constructora-software": "Explorá soluciones digitales para empresas de Villa Carlos Paz",
         "ranch-vcp": "Explorá soluciones web para gastronomía en Villa Carlos Paz",
         "juicy-branding": "Ver desarrollo web para comercios de Villa Carlos Paz",
         "muros-redes": "Conocé soluciones digitales para empresas de Villa Carlos Paz",
@@ -948,6 +949,9 @@
     "detailPageTitle": "{title} | Proyecto desarrollado por Synttek"
   },
   "BlogPage": {
+    "serviceLinks": {
+      "desarrollo-web": "Diseño de páginas web para empresas"
+    },
     "backHome": "Volver al inicio",
     "eyebrow": "Blog",
     "headingLine1": "Desarrollo web, diseño y",
@@ -1079,6 +1083,8 @@
     "closingEyebrow": "Siguiente paso",
     "closingTitle": "Si querés ordenar tu presencia digital o tu operación, empecemos por el problema correcto.",
     "closingBody": "Contanos qué necesitás construir, qué fricción querés resolver y en qué etapa está tu negocio. A partir de ahí definimos el mejor camino.",
+    "webQuoteBody": "Para preparar tu presupuesto, contanos qué hace tu empresa, qué querés lograr con la web y cuándo te gustaría publicarla. Si ya tenés un sitio, incluí el enlace.",
+    "webQuoteCta": "Pedir presupuesto",
     "localAreas": {
       "title": "Desarrollo web según el mercado local",
       "description": "Si tu negocio opera en Villa Carlos Paz o Córdoba, podés conocer el enfoque específico para cada ciudad.",
@@ -1262,9 +1268,9 @@
       ]
     },
     "proof": {
-      "eyebrow": "Caso real · Villa Carlos Paz",
-      "title": "<hl>Cari Turismo</hl>: una web pensada para consultas por WhatsApp",
-      "description": "Proyecto para una agencia de turismo de Villa Carlos Paz, con una propuesta editorial, SEO local y contacto directo por WhatsApp.",
+      "eyebrow": "Proyectos reales · Villa Carlos Paz",
+      "title": "Web y software para <hl>negocios de Carlos Paz</hl>",
+      "description": "Una web para captar consultas turísticas y un sistema que reúne obras, presupuestos, gastos e inventario para una constructora local.",
       "ctaLabel": "Ver el proyecto"
     },
     "cta": {

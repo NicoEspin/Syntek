@@ -16,6 +16,7 @@ import {
 import { useTranslations } from "next-intl";
 import "react-toastify/dist/ReactToastify.css";
 import TitleSection from "@/app/components/(common)/TitleSection";
+import { trackContactEvent } from "@/app/components/ContactAnalytics";
 import {
   FacebookIcon,
   InstagramIcon,
@@ -344,6 +345,7 @@ const Contact = ({ pageHeading = false }) => {
 
     send
       .then(() => {
+        trackContactEvent("generate_lead");
         setForm({ name: "", phone: "", message: "" });
         setSelectedGoal(null);
         setDirection(-1);
