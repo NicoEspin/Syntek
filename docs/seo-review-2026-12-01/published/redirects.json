@@ -1,0 +1,582 @@
+[
+  [
+    {
+      "url": "http://synttek.com/es",
+      "status": 308,
+      "location": "https://synttek.com/es"
+    },
+    {
+      "url": "https://synttek.com/es",
+      "status": 308,
+      "location": "https://www.synttek.com/es"
+    },
+    {
+      "url": "https://www.synttek.com/es",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://synttek.com/es/",
+      "status": 308,
+      "location": "https://synttek.com/es/"
+    },
+    {
+      "url": "https://synttek.com/es/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/"
+    },
+    {
+      "url": "https://www.synttek.com/es/",
+      "status": 308,
+      "location": "/es"
+    },
+    {
+      "url": "https://www.synttek.com/es",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://www.synttek.com/es",
+      "status": 308,
+      "location": "https://www.synttek.com/es"
+    },
+    {
+      "url": "https://www.synttek.com/es",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://www.synttek.com/es/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/"
+    },
+    {
+      "url": "https://www.synttek.com/es/",
+      "status": 308,
+      "location": "/es"
+    },
+    {
+      "url": "https://www.synttek.com/es",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://synttek.com/es",
+      "status": 308,
+      "location": "https://www.synttek.com/es"
+    },
+    {
+      "url": "https://www.synttek.com/es",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://synttek.com/es/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/"
+    },
+    {
+      "url": "https://www.synttek.com/es/",
+      "status": 308,
+      "location": "/es"
+    },
+    {
+      "url": "https://www.synttek.com/es",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://www.synttek.com/es",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://www.synttek.com/es/",
+      "status": 308,
+      "location": "/es"
+    },
+    {
+      "url": "https://www.synttek.com/es",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://synttek.com/es/servicios/desarrollo-web",
+      "status": 308,
+      "location": "https://synttek.com/es/servicios/desarrollo-web"
+    },
+    {
+      "url": "https://synttek.com/es/servicios/desarrollo-web",
+      "status": 308,
+      "location": "https://www.synttek.com/es/servicios/desarrollo-web"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/desarrollo-web",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://synttek.com/es/servicios/desarrollo-web/",
+      "status": 308,
+      "location": "https://synttek.com/es/servicios/desarrollo-web/"
+    },
+    {
+      "url": "https://synttek.com/es/servicios/desarrollo-web/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/servicios/desarrollo-web/"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/desarrollo-web/",
+      "status": 308,
+      "location": "/es/servicios/desarrollo-web"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/desarrollo-web",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://www.synttek.com/es/servicios/desarrollo-web",
+      "status": 308,
+      "location": "https://www.synttek.com/es/servicios/desarrollo-web"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/desarrollo-web",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://www.synttek.com/es/servicios/desarrollo-web/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/servicios/desarrollo-web/"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/desarrollo-web/",
+      "status": 308,
+      "location": "/es/servicios/desarrollo-web"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/desarrollo-web",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://synttek.com/es/servicios/desarrollo-web",
+      "status": 308,
+      "location": "https://www.synttek.com/es/servicios/desarrollo-web"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/desarrollo-web",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://synttek.com/es/servicios/desarrollo-web/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/servicios/desarrollo-web/"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/desarrollo-web/",
+      "status": 308,
+      "location": "/es/servicios/desarrollo-web"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/desarrollo-web",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://www.synttek.com/es/servicios/desarrollo-web",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://www.synttek.com/es/servicios/desarrollo-web/",
+      "status": 308,
+      "location": "/es/servicios/desarrollo-web"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/desarrollo-web",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://synttek.com/es/servicios/software-a-medida",
+      "status": 308,
+      "location": "https://synttek.com/es/servicios/software-a-medida"
+    },
+    {
+      "url": "https://synttek.com/es/servicios/software-a-medida",
+      "status": 308,
+      "location": "https://www.synttek.com/es/servicios/software-a-medida"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/software-a-medida",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://synttek.com/es/servicios/software-a-medida/",
+      "status": 308,
+      "location": "https://synttek.com/es/servicios/software-a-medida/"
+    },
+    {
+      "url": "https://synttek.com/es/servicios/software-a-medida/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/servicios/software-a-medida/"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/software-a-medida/",
+      "status": 308,
+      "location": "/es/servicios/software-a-medida"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/software-a-medida",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://www.synttek.com/es/servicios/software-a-medida",
+      "status": 308,
+      "location": "https://www.synttek.com/es/servicios/software-a-medida"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/software-a-medida",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://www.synttek.com/es/servicios/software-a-medida/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/servicios/software-a-medida/"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/software-a-medida/",
+      "status": 308,
+      "location": "/es/servicios/software-a-medida"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/software-a-medida",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://synttek.com/es/servicios/software-a-medida",
+      "status": 308,
+      "location": "https://www.synttek.com/es/servicios/software-a-medida"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/software-a-medida",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://synttek.com/es/servicios/software-a-medida/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/servicios/software-a-medida/"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/software-a-medida/",
+      "status": 308,
+      "location": "/es/servicios/software-a-medida"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/software-a-medida",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://www.synttek.com/es/servicios/software-a-medida",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://www.synttek.com/es/servicios/software-a-medida/",
+      "status": 308,
+      "location": "/es/servicios/software-a-medida"
+    },
+    {
+      "url": "https://www.synttek.com/es/servicios/software-a-medida",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://synttek.com/es/cordoba",
+      "status": 308,
+      "location": "https://synttek.com/es/cordoba"
+    },
+    {
+      "url": "https://synttek.com/es/cordoba",
+      "status": 308,
+      "location": "https://www.synttek.com/es/cordoba"
+    },
+    {
+      "url": "https://www.synttek.com/es/cordoba",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://synttek.com/es/cordoba/",
+      "status": 308,
+      "location": "https://synttek.com/es/cordoba/"
+    },
+    {
+      "url": "https://synttek.com/es/cordoba/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/cordoba/"
+    },
+    {
+      "url": "https://www.synttek.com/es/cordoba/",
+      "status": 308,
+      "location": "/es/cordoba"
+    },
+    {
+      "url": "https://www.synttek.com/es/cordoba",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://www.synttek.com/es/cordoba",
+      "status": 308,
+      "location": "https://www.synttek.com/es/cordoba"
+    },
+    {
+      "url": "https://www.synttek.com/es/cordoba",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://www.synttek.com/es/cordoba/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/cordoba/"
+    },
+    {
+      "url": "https://www.synttek.com/es/cordoba/",
+      "status": 308,
+      "location": "/es/cordoba"
+    },
+    {
+      "url": "https://www.synttek.com/es/cordoba",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://synttek.com/es/cordoba",
+      "status": 308,
+      "location": "https://www.synttek.com/es/cordoba"
+    },
+    {
+      "url": "https://www.synttek.com/es/cordoba",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://synttek.com/es/cordoba/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/cordoba/"
+    },
+    {
+      "url": "https://www.synttek.com/es/cordoba/",
+      "status": 308,
+      "location": "/es/cordoba"
+    },
+    {
+      "url": "https://www.synttek.com/es/cordoba",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://www.synttek.com/es/cordoba",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://www.synttek.com/es/cordoba/",
+      "status": 308,
+      "location": "/es/cordoba"
+    },
+    {
+      "url": "https://www.synttek.com/es/cordoba",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://synttek.com/es/villa-carlos-paz",
+      "status": 308,
+      "location": "https://synttek.com/es/villa-carlos-paz"
+    },
+    {
+      "url": "https://synttek.com/es/villa-carlos-paz",
+      "status": 308,
+      "location": "https://www.synttek.com/es/villa-carlos-paz"
+    },
+    {
+      "url": "https://www.synttek.com/es/villa-carlos-paz",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://synttek.com/es/villa-carlos-paz/",
+      "status": 308,
+      "location": "https://synttek.com/es/villa-carlos-paz/"
+    },
+    {
+      "url": "https://synttek.com/es/villa-carlos-paz/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/villa-carlos-paz/"
+    },
+    {
+      "url": "https://www.synttek.com/es/villa-carlos-paz/",
+      "status": 308,
+      "location": "/es/villa-carlos-paz"
+    },
+    {
+      "url": "https://www.synttek.com/es/villa-carlos-paz",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://www.synttek.com/es/villa-carlos-paz",
+      "status": 308,
+      "location": "https://www.synttek.com/es/villa-carlos-paz"
+    },
+    {
+      "url": "https://www.synttek.com/es/villa-carlos-paz",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "http://www.synttek.com/es/villa-carlos-paz/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/villa-carlos-paz/"
+    },
+    {
+      "url": "https://www.synttek.com/es/villa-carlos-paz/",
+      "status": 308,
+      "location": "/es/villa-carlos-paz"
+    },
+    {
+      "url": "https://www.synttek.com/es/villa-carlos-paz",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://synttek.com/es/villa-carlos-paz",
+      "status": 308,
+      "location": "https://www.synttek.com/es/villa-carlos-paz"
+    },
+    {
+      "url": "https://www.synttek.com/es/villa-carlos-paz",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://synttek.com/es/villa-carlos-paz/",
+      "status": 308,
+      "location": "https://www.synttek.com/es/villa-carlos-paz/"
+    },
+    {
+      "url": "https://www.synttek.com/es/villa-carlos-paz/",
+      "status": 308,
+      "location": "/es/villa-carlos-paz"
+    },
+    {
+      "url": "https://www.synttek.com/es/villa-carlos-paz",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://www.synttek.com/es/villa-carlos-paz",
+      "status": 200,
+      "location": null
+    }
+  ],
+  [
+    {
+      "url": "https://www.synttek.com/es/villa-carlos-paz/",
+      "status": 308,
+      "location": "/es/villa-carlos-paz"
+    },
+    {
+      "url": "https://www.synttek.com/es/villa-carlos-paz",
+      "status": 200,
+      "location": null
+    }
+  ]
+]

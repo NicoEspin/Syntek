@@ -1,0 +1,304 @@
+[
+  {
+    "locale": "es",
+    "javaScriptEnabled": false,
+    "h1": "Desarrollo web, software y automatizaciones para empresas y negocios",
+    "label": "Desarrollo web, software y automatizaciones para empresas y negocios",
+    "paragraph": "Desde Villa Carlos Paz trabajamos con empresas de Córdoba y toda Argentina para ordenar su presencia digital, procesos y consultas.",
+    "ancestors": [
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "flex",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "flex",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      }
+    ],
+    "paragraphBounds": {
+      "x": 16,
+      "y": 455.109375,
+      "width": 380,
+      "height": 78
+    },
+    "font": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif",
+    "links": [
+      {
+        "href": "/es/servicios/desarrollo-web",
+        "text": "Desarrollo Web"
+      },
+      {
+        "href": "/es/servicios/landing-pages",
+        "text": "Landing Pages"
+      },
+      {
+        "href": "/es/servicios/software-a-medida",
+        "text": "Software a Medida"
+      },
+      {
+        "href": "/es/servicios/automatizaciones",
+        "text": "Automatizaciones"
+      },
+      {
+        "href": "/es/servicios/ecommerce",
+        "text": "Ecommerce"
+      },
+      {
+        "href": "/es/servicios/branding",
+        "text": "Branding"
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "locale": "es",
+    "javaScriptEnabled": true,
+    "h1": "Desarrollo web, software y automatizaciones para empresas y negocios",
+    "label": "Desarrollo web, software y automatizaciones para empresas y negocios",
+    "paragraph": "Desde Villa Carlos Paz trabajamos con empresas de Córdoba y toda Argentina para ordenar su presencia digital, procesos y consultas.",
+    "ancestors": [
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "flex",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "flex",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      }
+    ],
+    "paragraphBounds": {
+      "x": 16,
+      "y": 455.109375,
+      "width": 380,
+      "height": 78
+    },
+    "font": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif",
+    "links": [
+      {
+        "href": "/es/servicios/desarrollo-web",
+        "text": "Desarrollo Web"
+      },
+      {
+        "href": "/es/servicios/landing-pages",
+        "text": "Landing Pages"
+      },
+      {
+        "href": "/es/servicios/software-a-medida",
+        "text": "Software a Medida"
+      },
+      {
+        "href": "/es/servicios/automatizaciones",
+        "text": "Automatizaciones"
+      },
+      {
+        "href": "/es/servicios/ecommerce",
+        "text": "Ecommerce"
+      },
+      {
+        "href": "/es/servicios/branding",
+        "text": "Branding"
+      }
+    ],
+    "overflow": false,
+    "focusActivatesSoftware": true,
+    "errors": [
+      "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    ]
+  },
+  {
+    "locale": "en",
+    "javaScriptEnabled": false,
+    "h1": "Web development, software and automations for companies and businesses",
+    "label": "Web development, software and automations for companies and businesses",
+    "paragraph": "From Villa Carlos Paz, we work with companies in Córdoba and across Argentina to organize their digital presence, processes and inquiries.",
+    "ancestors": [
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "flex",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "flex",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      }
+    ],
+    "paragraphBounds": {
+      "x": 16,
+      "y": 474.234375,
+      "width": 380,
+      "height": 78
+    },
+    "font": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif",
+    "links": [
+      {
+        "href": "/en/services/desarrollo-web",
+        "text": "Web Development"
+      },
+      {
+        "href": "/en/services/landing-pages",
+        "text": "Landing Pages"
+      },
+      {
+        "href": "/en/services/software-a-medida",
+        "text": "Custom Software"
+      },
+      {
+        "href": "/en/services/automatizaciones",
+        "text": "Automations"
+      },
+      {
+        "href": "/en/services/ecommerce",
+        "text": "Ecommerce"
+      },
+      {
+        "href": "/en/services/branding",
+        "text": "Branding"
+      }
+    ],
+    "overflow": false,
+    "errors": []
+  },
+  {
+    "locale": "en",
+    "javaScriptEnabled": true,
+    "h1": "Web development, software and automations for companies and businesses",
+    "label": "Web development, software and automations for companies and businesses",
+    "paragraph": "From Villa Carlos Paz, we work with companies in Córdoba and across Argentina to organize their digital presence, processes and inquiries.",
+    "ancestors": [
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "flex",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "flex",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      },
+      {
+        "opacity": "1",
+        "display": "block",
+        "visibility": "visible"
+      }
+    ],
+    "paragraphBounds": {
+      "x": 16,
+      "y": 474.234375,
+      "width": 380,
+      "height": 78
+    },
+    "font": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif",
+    "links": [
+      {
+        "href": "/en/services/desarrollo-web",
+        "text": "Web Development"
+      },
+      {
+        "href": "/en/services/landing-pages",
+        "text": "Landing Pages"
+      },
+      {
+        "href": "/en/services/software-a-medida",
+        "text": "Custom Software"
+      },
+      {
+        "href": "/en/services/automatizaciones",
+        "text": "Automations"
+      },
+      {
+        "href": "/en/services/ecommerce",
+        "text": "Ecommerce"
+      },
+      {
+        "href": "/en/services/branding",
+        "text": "Branding"
+      }
+    ],
+    "overflow": false,
+    "focusActivatesSoftware": true,
+    "errors": [
+      "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    ]
+  }
+]

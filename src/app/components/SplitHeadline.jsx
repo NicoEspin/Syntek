@@ -45,6 +45,7 @@ export default function SplitHeadline({
             transition={{ duration: prefersReduced ? 0.01 : 0.65, delay: delay + i * stagger, ease: EASE_PREMIUM }}
           >
             {word}
+            {i < words.length - 1 ? " " : null}
           </motion.span>
         </span>
       ))}

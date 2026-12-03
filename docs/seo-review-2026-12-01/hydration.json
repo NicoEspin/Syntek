@@ -1,0 +1,26 @@
+[
+  {
+    "base": "https://www.synttek.com",
+    "reducedMotion": "no-preference",
+    "errors": []
+  },
+  {
+    "base": "https://www.synttek.com",
+    "reducedMotion": "reduce",
+    "errors": [
+      "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    ]
+  },
+  {
+    "base": "http://localhost:3100",
+    "reducedMotion": "no-preference",
+    "errors": []
+  },
+  {
+    "base": "http://localhost:3100",
+    "reducedMotion": "reduce",
+    "errors": [
+      "Minified React error #418; visit https://react.dev/errors/418?args[]=HTML&args[]= for the full message or use the non-minified dev environment for full errors and additional helpful warnings."
+    ]
+  }
+]

@@ -5,7 +5,6 @@ import { motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 import MagneticButton from "@/app/components/MagneticButton";
 import HeroFloatingCards from "@/app/components/HeroFloatingCards";
-import RevealBlock from "@/app/components/RevealBlock";
 import SplitHeadline from "@/app/components/SplitHeadline";
 import useMediaQuery from "@/app/components/useMediaQuery";
 import useHeroGlow from "@/app/components/useHeroGlow";
@@ -132,9 +131,10 @@ const HeroV2 = () => {
           className="mb-8 text-[clamp(2rem,4.6vw,3.7rem)] font-black leading-[1.02] tracking-tight text-white"
         />
 
-        <RevealBlock delay={0.2} className="mb-10 max-w-xl text-base font-light leading-relaxed text-white/42 md:text-lg">
-          <p>{t("hero.subtitle")}</p>
-        </RevealBlock>
+        {/* LCP copy must be painted from the server HTML, before hydration. */}
+        <p className="mb-10 max-w-xl text-base font-light leading-relaxed text-white/42 md:text-lg">
+          {t("hero.subtitle")}
+        </p>
 
         <motion.div
           variants={heroVariants}

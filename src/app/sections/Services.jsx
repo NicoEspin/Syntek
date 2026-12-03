@@ -50,6 +50,7 @@ function ServiceRow({
       variants={itemVariants}
       onMouseEnter={onEnter}
       onMouseLeave={onLeave}
+      onFocusCapture={onEnter}
       className="group relative border-b border-white/[0.06] last:border-b-0"
     >
       {/* Línea de acento que se expande al hover */}
@@ -70,7 +71,9 @@ function ServiceRow({
         {/* Título con indicador de acento en hover */}
         <div className="flex-1 flex items-center gap-4 min-w-0">
           <h3 className="text-xl md:text-2xl lg:text-3xl font-semibold tracking-tight text-white/80 transition-colors duration-400 group-hover:text-white leading-tight truncate">
-            {title}
+            <Link href={href} className="rounded-sm focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary1">
+              {title}
+            </Link>
           </h3>
 
           {/* Dot de color del servicio */}

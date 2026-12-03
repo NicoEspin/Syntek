@@ -1,0 +1,314 @@
+[
+  {
+    "phase": "published",
+    "width": 412,
+    "h1Text": "Desarrolloweb,softwareyautomatizacionesparaempresasynegocios",
+    "h1Bounds": {
+      "x": 16,
+      "y": 270.109375,
+      "width": 380,
+      "height": 153
+    },
+    "fonts": [
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Fallback",
+        "status": "loaded",
+        "display": "auto"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono Fallback",
+        "status": "unloaded",
+        "display": "auto"
+      }
+    ]
+  },
+  {
+    "phase": "published",
+    "width": 1440,
+    "h1Text": "Desarrolloweb,softwareyautomatizacionesparaempresasynegocios",
+    "h1Bounds": {
+      "x": 336,
+      "y": 315.625,
+      "width": 768,
+      "height": 209.25
+    },
+    "fonts": [
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Fallback",
+        "status": "loaded",
+        "display": "auto"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono Fallback",
+        "status": "loaded",
+        "display": "auto"
+      }
+    ]
+  },
+  {
+    "phase": "local",
+    "width": 412,
+    "h1Text": "Desarrollo web, software y automatizaciones para empresas y negocios",
+    "h1Bounds": {
+      "x": 16,
+      "y": 270.109375,
+      "width": 380,
+      "height": 153
+    },
+    "fonts": [
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Fallback",
+        "status": "loaded",
+        "display": "auto"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono Fallback",
+        "status": "unloaded",
+        "display": "auto"
+      }
+    ]
+  },
+  {
+    "phase": "local",
+    "width": 1440,
+    "h1Text": "Desarrollo web, software y automatizaciones para empresas y negocios",
+    "h1Bounds": {
+      "x": 336,
+      "y": 315.625,
+      "width": 768,
+      "height": 209.25
+    },
+    "fonts": [
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Fallback",
+        "status": "loaded",
+        "display": "auto"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "unloaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono",
+        "status": "loaded",
+        "display": "swap"
+      },
+      {
+        "family": "Geist Mono Fallback",
+        "status": "loaded",
+        "display": "auto"
+      }
+    ]
+  }
+]
