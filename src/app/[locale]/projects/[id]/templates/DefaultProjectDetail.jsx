@@ -2,11 +2,12 @@
 
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
-import { AnimatePresence, motion, useInView, useScroll, useTransform } from "motion/react";
+import { motion, useInView, useScroll, useTransform } from "motion/react";
 import { useTranslations } from "next-intl";
-import { useMemo, useRef, useState } from "react";
+import { useMemo, useRef } from "react";
 
-import Lightbox from "@/app/components/Lightbox";
+import ProjectFilm from "@/app/components/ProjectFilm";
+import ProjectMediaGallery from "@/app/components/ProjectMediaGallery";
 import ProjectCursor from "@/app/components/ProjectCursor";
 import { getContrastTextColor } from "@/lib/utils";
 
@@ -19,7 +20,8 @@ export default function DefaultProjectDetail({ project, nextProject, relatedServ
   const heroRef = useRef(null);
   const contentRef = useRef(null);
   const contentInView = useInView(contentRef, { once: true, margin: "-10%" });
-  const [lightboxIndex, setLightboxIndex] = useState(null);
+  const labels = t.raw("media.labels");
+  const media = t.has(`media.projects.${project.id}`) ? t.raw(`media.projects.${project.id}`) : {};
 
   const { scrollYProgress } = useScroll({
     target: heroRef,
@@ -57,7 +59,8 @@ export default function DefaultProjectDetail({ project, nextProject, relatedServ
             src={project.heroImage}
             alt={`${project.title} - ${project.subtitle}`}
             fill
-            priority
+            loading="eager"
+            fetchPriority="high"
             sizes="100vw"
             className="object-cover"
           />
@@ -146,60 +149,6 @@ export default function DefaultProjectDetail({ project, nextProject, relatedServ
               </p>
             </motion.div>
 
-            {project.demoVideo ? (
-              <motion.div
-                initial={{ opacity: 0, y: 40 }}
-                animate={contentInView ? { opacity: 1, y: 0 } : undefined}
-                transition={transition}
-                className="relative mb-8 overflow-hidden rounded-3xl border border-white/8 bg-black md:mb-10"
-              >
-                <div className="relative aspect-video">
-                  <video
-                    src={project.demoVideo}
-                    poster={project.heroImage}
-                    autoPlay
-                    muted
-                    loop
-                    playsInline
-                    preload="auto"
-                    aria-label={t("detail.demoVideoAlt", { title: project.title })}
-                    className="h-full w-full object-cover"
-                  />
-
-                  <span className="pointer-events-none absolute bottom-4 left-4 rounded-full border border-white/15 bg-black/50 px-3 py-1.5 text-[10px] font-medium uppercase tracking-[0.24em] text-white/78 backdrop-blur-sm">
-                    {t("detail.demoVideo")}
-                  </span>
-                </div>
-              </motion.div>
-            ) : null}
-
-            <div className="space-y-8 md:space-y-10">
-              {project.gallery.map((image, index) => (
-                <motion.button
-                  key={image}
-                  type="button"
-                  onClick={() => setLightboxIndex(index)}
-                  aria-label={t("detail.expandImage", { title: project.title })}
-                  initial={{ opacity: 0, y: 40 }}
-                  animate={contentInView ? { opacity: 1, y: 0 } : undefined}
-                  transition={{ ...transition, delay: index * 0.08 }}
-                  className="group relative block w-full cursor-zoom-in overflow-hidden rounded-3xl border border-white/8"
-                >
-                  <div className="relative aspect-[16/9]">
-                    <Image
-                      src={image}
-                      alt={t("detail.galleryImageAlt", {
-                        title: project.title,
-                        index: index + 1,
-                      })}
-                      fill
-                      sizes="(max-width: 1024px) 100vw, 70vw"
-                      className="object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.03]"
-                    />
-                  </div>
-                </motion.button>
-              ))}
-            </div>
           </div>
 
           <aside>
@@ -293,24 +242,10 @@ export default function DefaultProjectDetail({ project, nextProject, relatedServ
         </div>
       </section>
 
-      <AnimatePresence>
-        {lightboxIndex !== null ? (
-          <Lightbox
-            key="lightbox"
-            images={project.gallery}
-            alts={project.gallery.map((_, i) =>
-              t("detail.galleryImageAlt", { title: project.title, index: i + 1 })
-            )}
-            index={lightboxIndex}
-            onIndexChange={setLightboxIndex}
-            onClose={() => setLightboxIndex(null)}
-            closeLabel={t("detail.closeLightbox")}
-            prevLabel={t("detail.previousImage")}
-            nextLabel={t("detail.nextImage")}
-            counterText={(current, total) => t("detail.slideCounter", { current, total })}
-          />
-        ) : null}
-      </AnimatePresence>
+      <section className="mx-auto max-w-screen-2xl px-4 pb-24 md:px-5 lg:px-10 xl:px-24">
+        <ProjectFilm src={project.demoVideo} poster={project.coverImage} title={project.title} labels={{ ...labels, videoAlt: t("media.videoAlt", { title: project.title }) }} description={media.filmDescription} />
+        <ProjectMediaGallery images={project.gallery} labels={labels} title={project.title} frames={media.frames} />
+      </section>
 
       <NextProjectTeaser nextProject={nextProject} />
     </main>

@@ -873,6 +873,185 @@
     "pillar3-body": "Construimos para el futuro de tu empresa, no solo para el MVP. Arquitecturas limpias, código mantenible y decisiones técnicas que no te van a costar cara en 18 meses."
   },
   "Projects": {
+    "media": {
+      "labels": {
+        "film": "La experiencia en movimiento",
+        "filmDescription": "Recorré la demo para ver las transiciones y los flujos del proyecto.",
+        "videoFallback": "Abrir el video",
+        "gallery": "Una mirada al detalle",
+        "expandHint": "Seleccioná una imagen para ampliarla",
+        "expand": "Ampliar imagen",
+        "frameTitle": "Vista {index}",
+        "imageAlt": "{title}: captura {index}",
+        "close": "Cerrar galería",
+        "previous": "Imagen anterior",
+        "next": "Siguiente imagen"
+      },
+      "videoAlt": "Demo del proyecto {title}",
+      "projects": {
+        "cari-turismo": {
+          "frames": [
+            {
+              "title": "Descubrir antes de consultar",
+              "body": "Las excursiones abren el recorrido con destinos y formatos distintos.",
+              "alt": "Catálogo de excursiones con City Tour Lacustre y circuitos de montaña."
+            },
+            {
+              "title": "Una propuesta, varias experiencias",
+              "body": "La grilla permite comparar actividades sin perder el acceso a la consulta.",
+              "alt": "Grilla de excursiones de Cari Turismo."
+            },
+            {
+              "title": "El destino tiene su propia historia",
+              "body": "La página de Valle de Punilla reúne contexto, recorrido y reserva por WhatsApp.",
+              "alt": "Página de Valle de Punilla con fotografía y acceso a WhatsApp."
+            }
+          ]
+        },
+        "constructora-software": {
+          "frames": [
+            {
+              "title": "De la obra a cada tarea",
+              "body": "Las etapas y tareas mantienen el avance dentro del contexto de la obra.",
+              "alt": "Tablero de etapas y tareas de una obra."
+            },
+            {
+              "title": "El presupuesto, con detalle",
+              "body": "Ítems, cantidades y condiciones comparten una misma vista de consulta.",
+              "alt": "Presupuesto con conceptos, cantidades, precios y condiciones comerciales."
+            },
+            {
+              "title": "Documentación donde se trabaja",
+              "body": "Los adjuntos quedan asociados a la obra para acompañar el seguimiento.",
+              "alt": "Pestaña de documentos con archivos y zonas para adjuntar documentación."
+            }
+          ]
+        },
+        "alquileres-carlos-paz": {
+          "frames": [
+            {
+              "title": "Una plataforma que sigue en marcha",
+              "body": "El portal existente es el punto de partida de una evolución técnica progresiva.",
+              "alt": "Presentación de la evolución técnica del portal A Carlos Paz."
+            }
+          ]
+        },
+        "hotel-california": {
+          "frames": [
+            {
+              "title": "Elegir una estadía",
+              "body": "Las habitaciones se presentan con su ambiente, prestaciones y disponibilidad.",
+              "alt": "Catálogo de habitaciones Clásica, Suite Lago y Suite Familiar."
+            },
+            {
+              "title": "Confianza antes de reservar",
+              "body": "Las reseñas acompañan el recorrido hacia la decisión de estadía.",
+              "alt": "Sección de reseñas de huéspedes del Hotel California."
+            },
+            {
+              "title": "La reserva, a un paso",
+              "body": "Fechas, huéspedes y beneficios de reserva directa reunidos en el cierre.",
+              "alt": "Formulario de reserva con fechas de llegada y salida."
+            }
+          ]
+        },
+        "viajes-cordoba": {
+          "frames": [
+            {
+              "title": "El viaje empieza en el destino",
+              "body": "Fotografía y propuesta de circuito conviven con una consulta directa.",
+              "alt": "Circuito Traslasierra Profundo con formulario de consulta."
+            },
+            {
+              "title": "Una voz propia",
+              "body": "El manifiesto explica la manera de viajar de la agencia.",
+              "alt": "Manifiesto editorial de Viajes Córdoba."
+            },
+            {
+              "title": "Opciones con contexto",
+              "body": "El circuito a medida ofrece una alternativa a las salidas prediseñadas.",
+              "alt": "Opciones de viajes y sección Circuito a Medida."
+            }
+          ]
+        },
+        "thumblify": {
+          "frames": [
+            {
+              "title": "La miniatura en su contexto",
+              "body": "La vista previa permite ver la creación dentro de una interfaz de YouTube.",
+              "alt": "Miniatura generada en una vista previa de YouTube."
+            },
+            {
+              "title": "Explorar lo que se puede crear",
+              "body": "La comunidad reúne generaciones públicas como referencia visual.",
+              "alt": "Galería de miniaturas públicas de la comunidad."
+            },
+            {
+              "title": "Del prompt a la imagen",
+              "body": "Configuración y resultado comparten el espacio de creación.",
+              "alt": "Generador de miniaturas con prompt, estilos y vista previa."
+            }
+          ]
+        },
+        "ranch-vcp": {
+          "frames": [
+            {
+              "title": "El menú como protagonista",
+              "body": "La selección de platos abre el camino al pedido.",
+              "alt": "Menú con hamburguesas, lomos y pizzas de Ranch VCP."
+            },
+            {
+              "title": "También se elige un lugar",
+              "body": "El salón y la gastronomía muestran la experiencia de comer en Ranch.",
+              "alt": "Fotografías del salón y de un plato servido."
+            },
+            {
+              "title": "La experiencia de quienes fueron",
+              "body": "Las reseñas suman contexto a la propuesta gastronómica.",
+              "alt": "Sección de opiniones de clientes de Ranch VCP."
+            }
+          ]
+        },
+        "synttek-leads-engine": {
+          "frames": [
+            {
+              "title": "La búsqueda tiene un punto de partida",
+              "body": "Categoría, ciudad y estado del sistema ordenan el inicio del trabajo.",
+              "alt": "Panel de búsqueda de leads por categoría y ciudad."
+            },
+            {
+              "title": "Información para decidir",
+              "body": "Los leads se reúnen en una tabla con filtros y acciones de seguimiento.",
+              "alt": "Tabla de leads con contactos, estados y filtros."
+            },
+            {
+              "title": "Del contacto al seguimiento",
+              "body": "El tablero comercial permite recorrer los estados de cada oportunidad.",
+              "alt": "CRM de seguimiento comercial en vista Kanban."
+            }
+          ]
+        },
+        "portfolio-nicolas-espin": {
+          "frames": [
+            {
+              "title": "Una presentación personal",
+              "body": "El retrato y la dirección de arte abren el recorrido del portfolio.",
+              "alt": "Presentación de Nicolás Espín con retrato sobre fondo oscuro."
+            },
+            {
+              "title": "La experiencia detrás del trabajo",
+              "body": "La trayectoria profesional acompaña la presentación de capacidades.",
+              "alt": "Sección de experiencia profesional del portfolio."
+            },
+            {
+              "title": "Los proyectos como evidencia",
+              "body": "El índice reúne productos y casos para explorar el trabajo realizado.",
+              "alt": "Listado de proyectos del portfolio de Nicolás Espín."
+            }
+          ]
+        }
+      }
+    },
     "sectionLabel": "Proyectos",
     "sectionTitle": "Trabajo\nselecto.",
     "headline-line1": "Trabajo",

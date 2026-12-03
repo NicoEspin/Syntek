@@ -1,4 +1,7 @@
 import Image from "next/image";
+import { getTranslations } from "next-intl/server";
+import ProjectFilm from "@/app/components/ProjectFilm";
+import ProjectMediaGallery from "@/app/components/ProjectMediaGallery";
 import { Link } from "@/i18n/navigation";
 import NextProjectTeaser from "./templates/NextProjectTeaser";
 
@@ -42,12 +45,17 @@ function ListSection({ section }) {
   );
 }
 
-export default function CaseStudyDetail({
+export default async function CaseStudyDetail({
+  locale,
   project,
   nextProject,
   relatedArticles,
   relatedServices,
 }) {
+  const t = await getTranslations({ locale, namespace: "Projects.media" });
+  const labels = t.raw("labels");
+  const media = t.has(`projects.${project.id}`) ? t.raw(`projects.${project.id}`) : {};
+  const images = [...new Set([...(project.gallery || []), ...(project.caseStudy.solution.images || [])])];
   const { caseStudy } = project;
   const { hero, snapshot, context, challenge, strategy, solution, decisions, architecture, results, cta } = caseStudy;
 
@@ -58,12 +66,12 @@ export default function CaseStudyDetail({
           src={project.heroImage}
           alt={hero.imageAlt}
           fill
-          priority
+          loading="eager"
+          fetchPriority="high"
           sizes="100vw"
           className="-z-10 object-cover opacity-55"
         />
         <div className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgba(10,10,10,0.3),rgba(10,10,10,0.7)_48%,#0a0a0a)]" />
-        <div className="absolute inset-0 -z-10 opacity-20" style={{ background: `radial-gradient(circle at 76% 20%, ${project.accentColor}, transparent 32%)` }} />
 
         <div className="mx-auto w-full max-w-screen-2xl px-4 pb-16 pt-28 md:px-5 lg:px-10 xl:px-24">
           <Link
@@ -92,7 +100,7 @@ export default function CaseStudyDetail({
         <dl className="grid gap-px overflow-hidden border border-white/8 bg-white/8 md:grid-cols-3">
           {snapshot.items.map((item) => (
             <div key={item.label} className="bg-neutral-950 p-6">
-              <dt className="text-[10px] uppercase tracking-[0.24em] text-white/38">{item.label}</dt>
+              <dt className="text-[10px] uppercase tracking-[0.24em] text-white/60">{item.label}</dt>
               <dd className="mt-3 text-sm text-white/85">{item.value}</dd>
             </div>
           ))}
@@ -100,32 +108,15 @@ export default function CaseStudyDetail({
       </section>
 
       <article className="mx-auto max-w-screen-2xl px-4 md:px-5 lg:px-10 xl:px-24">
-        <NarrativeSection section={context} />
-        <NarrativeSection section={challenge} className="border-t border-white/8" />
+        <div className="grid gap-x-20 border-t border-white/8 md:grid-cols-2">
+          <NarrativeSection section={context} />
+          <NarrativeSection section={challenge} />
+        </div>
+        <ProjectFilm src={project.demoVideo} poster={project.coverImage} title={project.title} labels={{ ...labels, videoAlt: t("videoAlt", { title: project.title }) }} description={media.filmDescription} />
         <NarrativeSection section={strategy} className="border-t border-white/8" />
 
-        <section className="border-t border-white/8 py-16 md:py-24">
-          <div className="grid gap-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:items-end">
-            <div className="max-w-xl">
-              <h2 className="text-display-sm leading-display tracking-display text-balance">{solution.title}</h2>
-              <p className="mt-6 text-base leading-relaxed text-white/70 md:text-lg">{solution.body}</p>
-            </div>
-            <div className="grid gap-4 sm:grid-cols-2">
-              {solution.images.map((image, index) => (
-                <figure key={image} className="relative aspect-[4/3] overflow-hidden border border-white/8 bg-neutral-900">
-                  <Image
-                    src={image}
-                    alt={project.title}
-                    fill
-                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 40vw"
-                    className="object-cover"
-                  />
-                  <figcaption className="sr-only">{`${project.title} ${index + 1}`}</figcaption>
-                </figure>
-              ))}
-            </div>
-          </div>
-        </section>
+        <NarrativeSection section={solution} className="border-t border-white/8" />
+        <ProjectMediaGallery images={images} labels={labels} title={project.title} frames={media.frames} />
 
         <ListSection section={decisions} />
         <ListSection section={architecture} />
@@ -147,7 +138,7 @@ export default function CaseStudyDetail({
           <div className="space-y-10">
             {relatedServices.length > 0 ? (
               <div>
-                <h3 className="text-[10px] uppercase tracking-[0.24em] text-white/40">{cta.relatedServicesTitle}</h3>
+                <h3 className="text-[10px] uppercase tracking-[0.24em] text-white/60">{cta.relatedServicesTitle}</h3>
                 <ul className="mt-4 space-y-2">
                   {relatedServices.map((service) => (
                     <li key={service.slug}>
@@ -165,7 +156,7 @@ export default function CaseStudyDetail({
 
             {relatedArticles.length > 0 ? (
               <div>
-                <h3 className="text-[10px] uppercase tracking-[0.24em] text-white/40">{cta.relatedArticlesTitle}</h3>
+                <h3 className="text-[10px] uppercase tracking-[0.24em] text-white/60">{cta.relatedArticlesTitle}</h3>
                 <ul className="mt-4 space-y-2">
                   {relatedArticles.map((article) => (
                     <li key={article.slug}>

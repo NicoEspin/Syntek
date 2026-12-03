@@ -740,6 +740,185 @@
     "pillar3-body": "We build for the future of your business, not just the MVP. Clean architecture, maintainable code and technical decisions that won't cost you dearly in 18 months."
   },
   "Projects": {
+    "media": {
+      "labels": {
+        "film": "The experience in motion",
+        "filmDescription": "Play the demo to explore the project’s transitions and flows.",
+        "videoFallback": "Open video",
+        "gallery": "A closer look",
+        "expandHint": "Select an image to enlarge it",
+        "expand": "Enlarge image",
+        "frameTitle": "View {index}",
+        "imageAlt": "{title}: screenshot {index}",
+        "close": "Close gallery",
+        "previous": "Previous image",
+        "next": "Next image"
+      },
+      "videoAlt": "{title} project demo",
+      "projects": {
+        "cari-turismo": {
+          "frames": [
+            {
+              "title": "Discover before asking",
+              "body": "Excursions open the journey with different destinations and formats.",
+              "alt": "Excursion catalog featuring a lake tour and mountain routes."
+            },
+            {
+              "title": "One offer, many experiences",
+              "body": "The grid lets visitors compare activities while keeping inquiries within reach.",
+              "alt": "Cari Turismo excursion grid."
+            },
+            {
+              "title": "Every destination has a story",
+              "body": "The Valle de Punilla page brings together context, itinerary and WhatsApp booking.",
+              "alt": "Valle de Punilla page with photography and a WhatsApp link."
+            }
+          ]
+        },
+        "constructora-software": {
+          "frames": [
+            {
+              "title": "From project to task",
+              "body": "Stages and tasks keep progress within the context of the construction project.",
+              "alt": "Construction project stages and tasks board."
+            },
+            {
+              "title": "The budget, in detail",
+              "body": "Items, quantities and terms share one view for review.",
+              "alt": "Budget with line items, quantities, prices and commercial terms."
+            },
+            {
+              "title": "Documents where work happens",
+              "body": "Attachments stay linked to the project to support follow-up.",
+              "alt": "Documents tab with files and upload areas."
+            }
+          ]
+        },
+        "alquileres-carlos-paz": {
+          "frames": [
+            {
+              "title": "A platform that keeps running",
+              "body": "The existing portal is the starting point for progressive technical evolution.",
+              "alt": "Presentation of the A Carlos Paz portal technical evolution."
+            }
+          ]
+        },
+        "hotel-california": {
+          "frames": [
+            {
+              "title": "Choosing a stay",
+              "body": "Rooms are presented through their atmosphere, amenities and availability.",
+              "alt": "Classic, Lake Suite and Family Suite room catalog."
+            },
+            {
+              "title": "Trust before booking",
+              "body": "Reviews support the journey toward a booking decision.",
+              "alt": "Hotel California guest reviews section."
+            },
+            {
+              "title": "One step from booking",
+              "body": "Dates, guests and direct booking benefits come together at the close.",
+              "alt": "Booking form with arrival and departure dates."
+            }
+          ]
+        },
+        "viajes-cordoba": {
+          "frames": [
+            {
+              "title": "The journey starts with the destination",
+              "body": "Photography and itinerary details sit alongside a direct inquiry.",
+              "alt": "Traslasierra Profundo itinerary with an inquiry form."
+            },
+            {
+              "title": "A voice of its own",
+              "body": "The manifesto explains the agency’s approach to travel.",
+              "alt": "Viajes Córdoba editorial manifesto."
+            },
+            {
+              "title": "Options with context",
+              "body": "A custom itinerary offers an alternative to predefined departures.",
+              "alt": "Travel options and custom itinerary section."
+            }
+          ]
+        },
+        "thumblify": {
+          "frames": [
+            {
+              "title": "The thumbnail in context",
+              "body": "The preview shows the creation inside a YouTube interface.",
+              "alt": "Generated thumbnail in a YouTube preview."
+            },
+            {
+              "title": "Explore what can be created",
+              "body": "The community brings together public generations as visual references.",
+              "alt": "Community gallery of public thumbnails."
+            },
+            {
+              "title": "From prompt to image",
+              "body": "Settings and output share the creation workspace.",
+              "alt": "Thumbnail generator with prompt, styles and preview."
+            }
+          ]
+        },
+        "ranch-vcp": {
+          "frames": [
+            {
+              "title": "The menu takes center stage",
+              "body": "The selection of dishes opens the path to ordering.",
+              "alt": "Ranch VCP menu with burgers, sandwiches and pizzas."
+            },
+            {
+              "title": "Choosing a place, too",
+              "body": "The dining room and food show the experience of eating at Ranch.",
+              "alt": "Photographs of the dining room and a plated dish."
+            },
+            {
+              "title": "The experience of past visitors",
+              "body": "Reviews add context to the dining experience.",
+              "alt": "Ranch VCP customer reviews section."
+            }
+          ]
+        },
+        "synttek-leads-engine": {
+          "frames": [
+            {
+              "title": "A starting point for discovery",
+              "body": "Category, city and system status organize the start of the workflow.",
+              "alt": "Lead discovery panel by category and city."
+            },
+            {
+              "title": "Information for decisions",
+              "body": "Leads come together in a table with filters and follow-up actions.",
+              "alt": "Lead table with contacts, statuses and filters."
+            },
+            {
+              "title": "From contact to follow-up",
+              "body": "The sales board lets the team review the status of each opportunity.",
+              "alt": "Sales follow-up CRM in Kanban view."
+            }
+          ]
+        },
+        "portfolio-nicolas-espin": {
+          "frames": [
+            {
+              "title": "A personal introduction",
+              "body": "The portrait and art direction open the portfolio journey.",
+              "alt": "Nicolás Espín introduction with a portrait on a dark background."
+            },
+            {
+              "title": "The experience behind the work",
+              "body": "Professional experience supports the presentation of capabilities.",
+              "alt": "Portfolio professional experience section."
+            },
+            {
+              "title": "Projects as evidence",
+              "body": "The index brings together products and cases to explore the work.",
+              "alt": "Nicolás Espín portfolio project index."
+            }
+          ]
+        }
+      }
+    },
     "sectionLabel": "Projects",
     "sectionTitle": "Selected\nwork.",
     "sectionSubtitle": "A selection of projects where strategy, design and technology converge.",

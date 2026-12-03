@@ -126,6 +126,7 @@ const projectEntries = [
     },
     coverImage: "/projects/thumblify/cover.webp",
     heroImage: "/projects/thumblify/hero.webp",
+    demoVideo: "/projects/thumblify/Demo-Thumblify - Trim.webm",
     gallery: [
       "/projects/thumblify/gallery-1.webp",
       "/projects/thumblify/gallery-2.webp",

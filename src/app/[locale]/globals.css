@@ -282,3 +282,47 @@ body {
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
   background-color: rgba(255, 255, 255, 0.4);
 }
+
+/* Case study media: native dialog supplies focus trapping, Escape and inert background. */
+html:has(.case-media-dialog[open]) {
+  overflow: hidden;
+}
+
+.case-media-control {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  border: 1px solid rgb(255 255 255 / 20%);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: color 300ms var(--ease-premium), border-color 300ms var(--ease-premium);
+}
+
+.case-media-control:hover {
+  color: var(--color-primary1);
+  border-color: var(--color-primary1);
+}
+
+.case-media-control:focus-visible {
+  outline: 2px solid var(--color-primary1);
+  outline-offset: 4px;
+}
+
+@keyframes case-media-enter {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Progressive enhancement: content remains visible without JS or scroll timelines. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .case-media-reveal {
+      animation: case-media-enter both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+      animation-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+  }
+}
