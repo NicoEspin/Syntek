@@ -75,7 +75,7 @@ export default async function AboutPage({ params }) {
       foundingDate: "2025",
       numberOfEmployees: { "@type": "QuantitativeValue", value: 2 },
       employee: [
-        { "@type": "Person", name: "Nicolás Espín", jobTitle: "Fundador, Desarrollo y Estrategia" },
+        { "@type": "Person", name: "Nicolás Espin", jobTitle: "Fundador, Desarrollo y Estrategia", url: "https://nicolasespin.vercel.app/" },
         { "@type": "Person", name: "Antto Cattalano", jobTitle: "Diseño y Contenido" },
       ],
     },

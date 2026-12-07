@@ -453,14 +453,14 @@
           "number": "01",
           "category": "Diagnóstico",
           "title": "Encontramos la fricción.",
-          "description": "Detectamos dónde se pierden consultas, tiempo y oportunidades. Analizamos tus canales, procesos y herramientas antes de proponer una solución.",
+          "description": "Nos reunimos para entender dónde está parado el negocio, qué lo está frenando, qué consume tiempo y por qué creés que pasa.",
           "outcome": "Mapa de oportunidades"
         },
         {
           "number": "02",
           "category": "Estrategia",
           "title": "Definimos la jugada correcta.",
-          "description": "Priorizamos lo que realmente necesita el negocio: una landing, un ecommerce, una automatización o un sistema interno.",
+          "description": "Si el problema es la presencia o las consultas, evaluamos web y contenido. Si está en la operación, definimos un sistema o una automatización.",
           "outcome": "Ruta de proyecto"
         },
         {
@@ -473,9 +473,9 @@
         {
           "number": "04",
           "category": "Lanzamiento y mejora",
-          "title": "Lo hacemos crecer.",
-          "description": "Publicamos, medimos resultados y mejoramos el sistema con el negocio ya en movimiento.",
-          "outcome": "Evolución continua"
+          "title": "Acompañamos la entrega.",
+          "description": "Revisamos lo desarrollado con vos y sumamos un mes de mantenimiento gratuito para comprobar el funcionamiento y resolver problemas.",
+          "outcome": "Un mes de mantenimiento incluido"
         }
       ],
       "visual": {
@@ -526,7 +526,7 @@
         },
         {
           "question": "¿Cuánto cuesta una página web en Argentina en 2026?",
-          "answer": "Varía según el alcance: una landing simple no es lo mismo que un ecommerce o un sistema a medida. Te armamos una propuesta con precio claro después del diagnóstico, sin sorpresas ni paquetes genéricos."
+          "answer": "Como referencia de Synttek: landing o web simple desde ARS 250.000, ecommerce desde ARS 600.000 y software a medida desde ARS 800.000. Los agentes de IA se presupuestan de forma personalizada. Confirmamos el alcance y el precio después del diagnóstico y podemos ofrecer planes de pago."
         },
         {
           "question": "¿Pueden conectar la web con WhatsApp?",
@@ -534,11 +534,11 @@
         },
         {
           "question": "¿Puedo actualizar mi web sin saber programar?",
-          "answer": "Sí, trabajamos con paneles simples para que puedas cambiar textos, precios o imágenes sin depender de nosotros para cada detalle."
+          "answer": "Si necesitás actualizar textos, precios o imágenes, lo definimos en el diagnóstico y lo incluimos en el alcance del proyecto. No todos los sitios necesitan el mismo panel de gestión."
         },
         {
           "question": "¿Trabajan con negocios de Córdoba y Argentina?",
-          "answer": "Sí. Tenemos base en Villa Carlos Paz y trabajamos con negocios y empresas de Córdoba y de toda Argentina, de forma remota o presencial según el proyecto."
+          "answer": "Sí. Hemos trabajado con referidos y recibido consultas de Córdoba y Villa Carlos Paz. La ubicación no limita el proyecto: coordinamos reuniones y trabajamos con la información del negocio."
         },
         {
           "question": "¿También hacen automatizaciones o sistemas internos?",
@@ -546,7 +546,7 @@
         },
         {
           "question": "¿Cuánto tarda un proyecto web profesional?",
-          "answer": "Una landing puede estar lista en semanas; un ecommerce o sistema a medida lleva más tiempo según el alcance. En la etapa de estrategia te damos un plazo concreto."
+          "answer": "Nuestros proyectos suelen llevar entre 2 y 5 semanas, según la solución. Acordamos el plazo después del diagnóstico y acompañamos la entrega con un mes gratuito de mantenimiento."
         }
       ]
     },
@@ -1246,7 +1246,7 @@
     "includesTitle": "Qué incluye",
     "approachTitle": "Enfoque",
     "processTitle": "Cómo trabajamos",
-    "processSubtitle": "Cada servicio se baja a un recorrido claro, con criterio visual, foco comercial y ejecución técnica seria.",
+    "processSubtitle": "Nos reunimos para entender qué frena al negocio, acordamos el alcance y acompañamos hasta la entrega y un mes adicional de mantenimiento.",
     "projectsTitle": "Proyectos relacionados",
     "projectsHeading": "Casos que muestran cómo pensamos, diseñamos y desarrollamos.",
     "projectsHeadingLine1": "Trabajo",
@@ -1278,7 +1278,7 @@
     "hero": {
       "eyebrow": "VILLA CARLOS PAZ · CÓRDOBA · DESDE 2025",
       "headline": "No somos una agencia más.\nSomos el equipo que diagnostica\nqué necesita <hl>tu negocio\ny lo construye.</hl>",
-      "paragraph": "La mayoría de las agencias te venden un servicio. Nosotros te preguntamos qué problema tenés. La respuesta puede ser una web, un software, un agente de IA o contenido visual — o todo junto. Todo desde el mismo equipo, todo conectado."
+      "paragraph": "Trabajamos con negocios que ya funcionan, pero dependen de Instagram y WhatsApp o gestionan todo con Excel. La primera reunión es para entender qué los frena. De ahí sale la solución: una web, un sistema a medida o agentes de IA."
     },
     "growthSystem": {
       "eyebrow": "EL SISTEMA",
@@ -1314,9 +1314,9 @@
     "philosophy": {
       "title": "Primero el diagnóstico. <hl>Después la solución.</hl>",
       "paragraphs": [
-        "No arrancamos por el servicio. Arrancamos por el problema. Qué perdés, qué te consume tiempo, qué impide que crezcas. La solución surge de ahí.",
-        "Usamos el stack técnico más moderno del mercado — Next.js, React, n8n, agentes de IA — no porque sea tendencia, sino porque construye cosas que duran y escalan.",
-        "No usamos WordPress. No tercerizamos. Lo que diseñamos es lo que entregamos."
+        "Primero preguntamos dónde está parado el negocio, qué lo está frenando, qué consume tiempo y por qué cree el cliente que pasa. Una landing con poca conversión y un negocio sin orden necesitan soluciones distintas.",
+        "Con Cari Turismo trabajamos la marca y la web, y hoy seguimos asesorando campañas de Meta Ads. Con Infoprepaga desarrollamos un sistema que recibe leads desde campañas y landings y los asigna automáticamente a vendedores.",
+        "Acompañamos cada desarrollo hasta la entrega y sumamos un mes gratuito de mantenimiento para revisar su funcionamiento y resolver problemas. El alcance y el plazo se acuerdan después del diagnóstico."
       ]
     },
     "team": {
@@ -1324,9 +1324,9 @@
       "title": "Dos personas. <hl>Todo el stack.</hl>",
       "members": [
         {
-          "name": "Nicolás Espín",
-          "role": "Fundador · Desarrollo & Estrategia",
-          "bio": "Desarrollo web, software a medida y agentes de IA. Manejo todo el ciclo: arquitectura, implementación y entrega.",
+          "name": "Nicolás Espin",
+          "role": "Fundador · Desarrollador full stack",
+          "bio": "Soy Nicolás Espin. En Synttek trabajo desde el diagnóstico del negocio hasta el desarrollo y la entrega de webs, sistemas a medida y automatizaciones. También usamos IA en nuestro CRM y en el proceso interno de marketing.",
           "tags": ["Next.js", "Node.js", "n8n", "IA"]
         },
         {
@@ -1341,7 +1341,7 @@
       "title": "Contanos dónde estás <hl>parado</hl>.",
       "subtitle": "Te decimos qué tiene sentido construir primero.",
       "cta": "Hablar por WhatsApp →",
-      "note": "Respondemos en menos de 2 horas. Sin compromiso."
+      "note": "Coordinamos una reunión para entender tu negocio."
     },
     "breadcrumbCurrent": "Sobre nosotros"
   },
@@ -1557,6 +1557,676 @@
       "projects": "Proyectos",
       "blog": "Blog",
       "contact": "Contacto"
+    }
+  },
+  "Editorial": {
+    "services": {
+      "desarrollo-web": {
+        "shortLabel": "Desarrollo Web",
+        "eyebrow": "Para negocios que ya funcionan",
+        "title": "Una web para que te conozcan fuera de Instagram",
+        "description": "Si cada consulta empieza por explicar lo mismo en WhatsApp, falta un lugar donde mostrar qué hacés y cómo contratarte. Primero revisamos tu negocio; después definimos qué tiene que resolver la web.",
+        "metaTitle": "Desarrollo web para negocios | Synttek",
+        "metaDescription": "Webs para negocios que dependen de Instagram y WhatsApp. Diagnóstico, diseño y desarrollo con acompañamiento y un mes de mantenimiento incluido.",
+        "heroPoints": [
+          "Diagnóstico antes de presupuestar",
+          "Información clara antes de la consulta",
+          "Un mes de mantenimiento incluido"
+        ],
+        "idealFor": [
+          "Negocios que ya venden, pero solo se muestran en redes",
+          "Empresas que repiten su presentación por WhatsApp",
+          "Equipos que necesitan distinguir un problema de ventas de uno operativo"
+        ],
+        "approachTitle": "Cari Turismo: marca, sitio y acompañamiento",
+        "approachBody": "Cari necesitaba hacerse visible como agencia de turismo en Villa Carlos Paz. Trabajamos su marca y su sitio para presentar sus propuestas. Hoy aparece en Google para su actividad y seguimos asesorándola con campañas de Meta Ads para buscar consultas más alineadas con sus paquetes.",
+        "stack": [
+          "Marca y sitio de Cari Turismo",
+          "Excursiones con su propio contexto",
+          "Contacto por WhatsApp desde las propuestas",
+          "Asesoramiento en campañas de Meta Ads"
+        ],
+        "problems": [
+          {
+            "title": "Fuera de las redes cuesta encontrarte",
+            "body": "Una persona que recibe tu nombre por un referido necesita conocer qué ofrecés sin recorrer publicaciones o pedirte toda la información por chat."
+          },
+          {
+            "title": "Cada consulta empieza desde cero",
+            "body": "Organizamos servicios, dudas y formas de contacto para que el interesado llegue a la conversación con contexto."
+          },
+          {
+            "title": "El problema puede estar en otro lado",
+            "body": "Si las consultas ya llegan, pero se pierden al cargarlas o repartirlas, revisamos el proceso. Puede hacer falta un sistema además de la web."
+          }
+        ],
+        "includes": [
+          {
+            "title": "Diagnóstico del negocio",
+            "body": "Nos reunimos para entender qué está frenando al negocio y qué consume tiempo antes de proponer una solución."
+          },
+          {
+            "title": "Información que te representa",
+            "body": "Trabajamos con los datos y ejemplos que aportás para explicar tu actividad con tus palabras."
+          },
+          {
+            "title": "Diseño y desarrollo",
+            "body": "Construimos el sitio según el alcance acordado, con un recorrido claro desde el celular hasta la consulta."
+          },
+          {
+            "title": "Entrega acompañada",
+            "body": "Revisamos lo desarrollado con vos y sumamos un mes gratuito de mantenimiento para comprobar su funcionamiento y resolver problemas."
+          }
+        ],
+        "process": [
+          {
+            "title": "Entender",
+            "body": "Una landing con poca conversión y un negocio sin orden necesitan diagnósticos distintos. Primero identificamos qué pasa."
+          },
+          {
+            "title": "Definir",
+            "body": "Acordamos qué debe resolver la web, qué información necesitamos y qué entra en el presupuesto."
+          },
+          {
+            "title": "Construir",
+            "body": "Diseñamos y desarrollamos con la información del negocio. El plazo habitual es de 2 a 5 semanas, según el alcance."
+          },
+          {
+            "title": "Acompañar",
+            "body": "Seguimos hasta la entrega y durante el mes adicional de mantenimiento. Si surge otra necesidad, definimos la siguiente etapa."
+          }
+        ],
+        "faqs": [
+          {
+            "question": "¿Cuánto cuesta una web?",
+            "answer": "Como referencia de Synttek, una landing o web simple parte de ARS 250.000. Otras páginas, integraciones o funciones se presupuestan según alcance. Es un precio de partida de nuestro servicio, no un promedio del mercado."
+          },
+          {
+            "question": "¿La web me asegura aparecer primero en Google?",
+            "answer": "No. Trabajamos la estructura y el contenido para que el sitio sea accesible y describa tu negocio. La indexación y las posiciones las decide Google."
+          },
+          {
+            "question": "¿Qué pasa después de la entrega?",
+            "answer": "Acompañamos el proyecto de principio a fin y sumamos un mes de mantenimiento gratuito después de la entrega para revisar el funcionamiento y resolver problemas de lo desarrollado. Las ampliaciones se acuerdan según el nuevo alcance."
+          },
+          {
+            "question": "¿Puedo pagar en cuotas?",
+            "answer": "Podemos ofrecer planes de pago. Acordamos las condiciones en la propuesta de cada proyecto; no hay una financiación única para todos los casos."
+          },
+          {
+            "question": "¿Cuánto tarda y qué tengo que aportar?",
+            "answer": "Nuestros proyectos suelen llevar entre 2 y 5 semanas, según la solución. Necesitamos información del negocio, sus procesos y lo que hoy lo está frenando. El plazo concreto se acuerda después del diagnóstico."
+          }
+        ]
+      },
+      "software-a-medida": {
+        "shortLabel": "Software a medida",
+        "eyebrow": "Cuando Excel te consume demasiado tiempo",
+        "title": "Software a medida para salir de Excel",
+        "description": "Si cargás leads, repartís contactos y preparás reportes en planillas, revisamos cómo trabaja tu equipo y construimos un sistema alrededor de ese proceso. Infoprepaga ya trabaja con una solución desarrollada por Synttek.",
+        "metaTitle": "Software a medida para reemplazar Excel | Synttek",
+        "metaDescription": "Sistemas para negocios que gestionan leads, asignaciones y seguimiento en Excel. Conocé el trabajo con Infoprepaga y nuestro proceso de diagnóstico.",
+        "heroPoints": [
+          "El proceso antes que las pantallas",
+          "Leads de campañas y landings en un sistema",
+          "Asignación automática a vendedores"
+        ],
+        "idealFor": [
+          "Negocios que ya funcionan y dependen de Excel",
+          "Equipos que cargan y reparten leads a mano",
+          "Empresas que necesitan ordenar la operación antes de sumar IA"
+        ],
+        "approachTitle": "Infoprepaga: de Excel a un sistema de trabajo",
+        "approachBody": "Infoprepaga gestionaba el negocio con Excel: carga de leads, asignación a vendedores, reportes y seguimientos manuales. Desarrollamos un sistema donde los contactos de campañas de Meta y de sus landings se cargan y asignan automáticamente. El equipo ahorra trabajo de carga y reparto y reduce la exposición a errores manuales. La atención por WhatsApp con agentes de venta es una próxima etapa prevista.",
+        "stack": [
+          "Caso implementado: Infoprepaga",
+          "Entrada de leads desde Meta y landings",
+          "Asignación automática a vendedores",
+          "Próxima etapa prevista: agentes de venta por WhatsApp"
+        ],
+        "problems": [
+          {
+            "title": "Cargar lo mismo en varios lugares",
+            "body": "Si cada lead requiere copiar información y repartirla, el volumen suma administración. En Infoprepaga automatizamos la entrada y la asignación."
+          },
+          {
+            "title": "El seguimiento depende de acordarse",
+            "body": "Revisamos cómo se registra cada contacto, quién lo toma y cómo se consulta su estado para ordenar el trabajo en un sistema compartido."
+          },
+          {
+            "title": "Se suman herramientas sin resolver el proceso",
+            "body": "Antes de agregar una función o un agente, necesitamos entender dónde se pierde tiempo y qué debería cambiar."
+          }
+        ],
+        "includes": [
+          {
+            "title": "Relevamiento de la operación",
+            "body": "Entendemos las tareas, las herramientas actuales y los pasos manuales que traban al equipo."
+          },
+          {
+            "title": "Alcance acordado",
+            "body": "Definimos qué proceso se resuelve primero y qué funciones necesita esa primera versión."
+          },
+          {
+            "title": "Sistema e integraciones",
+            "body": "Construimos la solución y las conexiones acordadas, como la entrada y asignación de leads que ya implementamos en Infoprepaga."
+          },
+          {
+            "title": "Entrega y revisión",
+            "body": "Acompañamos hasta la entrega y durante un mes adicional de mantenimiento gratuito."
+          }
+        ],
+        "process": [
+          {
+            "title": "Escuchar al equipo",
+            "body": "Qué hacen hoy, qué consume tiempo y qué creen que está causando el problema."
+          },
+          {
+            "title": "Priorizar",
+            "body": "Acordamos la primera solución y su alcance antes de presupuestar nuevas etapas."
+          },
+          {
+            "title": "Desarrollar",
+            "body": "Construimos a partir del proceso relevado. El plazo depende del alcance acordado."
+          },
+          {
+            "title": "Revisar y evolucionar",
+            "body": "Comprobamos el funcionamiento con el cliente y distinguimos mantenimiento de nuevas funciones."
+          }
+        ],
+        "faqs": [
+          {
+            "question": "¿Desde cuánto cuesta un sistema a medida?",
+            "answer": "Nuestros proyectos de software a medida parten de ARS 800.000. El presupuesto depende del proceso, las funciones y las integraciones acordadas después del diagnóstico."
+          },
+          {
+            "question": "¿Infoprepaga ya atiende WhatsApp con IA?",
+            "answer": "Lo implementado es el sistema de gestión con entrada y asignación automática de leads. Los agentes de venta para WhatsApp y prospección son una próxima etapa prevista."
+          },
+          {
+            "question": "¿Qué pasa después de la entrega?",
+            "answer": "Acompañamos el proyecto de principio a fin y sumamos un mes de mantenimiento gratuito después de la entrega para revisar el funcionamiento y resolver problemas de lo desarrollado. Las ampliaciones se acuerdan según el nuevo alcance."
+          },
+          {
+            "question": "¿Puedo pagar en cuotas?",
+            "answer": "Podemos ofrecer planes de pago. Acordamos las condiciones en la propuesta de cada proyecto; no hay una financiación única para todos los casos."
+          },
+          {
+            "question": "¿Cuánto tarda y qué tengo que aportar?",
+            "answer": "Nuestros proyectos suelen llevar entre 2 y 5 semanas, según la solución. Necesitamos información del negocio, sus procesos y lo que hoy lo está frenando. El plazo concreto se acuerda después del diagnóstico."
+          }
+        ]
+      },
+      "automatizaciones": {
+        "shortLabel": "Automatizaciones y agentes de IA",
+        "eyebrow": "A partir de las tareas que tu equipo repite",
+        "title": "Automatizaciones y agentes de IA",
+        "description": "Primero vemos qué tarea consume tiempo y qué información necesita. Después definimos si alcanza con conectar sistemas o si tiene sentido sumar un agente. En Synttek ya usamos IA en nuestro CRM y en el proceso de marketing.",
+        "metaTitle": "Automatizaciones y agentes de IA para negocios | Synttek",
+        "metaDescription": "Automatizaciones y agentes de IA según tu operación. Conocé los flujos que usamos en Synttek y el caso de asignación de leads de Infoprepaga.",
+        "heroPoints": [
+          "Diagnóstico de tareas y herramientas",
+          "Experiencia interna en CRM y marketing",
+          "Alcance según el trabajo a resolver"
+        ],
+        "idealFor": [
+          "Equipos que repiten cargas, avisos e investigaciones",
+          "Negocios con datos repartidos entre herramientas",
+          "Empresas que evalúan IA para un proceso concreto"
+        ],
+        "approachTitle": "Lo usamos en nuestra propia operación",
+        "approachBody": "Nuestro CRM usa IA para avisos, cargas, investigación y planificación de mensajes a leads. También tenemos un equipo de agentes para marketing: investiga a la competencia, planifica contenido, prepara posteos y carruseles y los publica en redes a partir de un mensaje por Telegram. Son usos internos de Synttek. Para otro negocio primero revisamos sus canales, su información y las acciones que quiere delegar.",
+        "stack": [
+          "CRM interno con IA para investigación y planificación",
+          "Agentes de marketing activados por Telegram",
+          "Preparación y publicación de contenido en redes",
+          "Infoprepaga: entrada y asignación automática de leads"
+        ],
+        "problems": [
+          {
+            "title": "Copiar y repartir contactos a mano",
+            "body": "En Infoprepaga resolvimos la entrada de leads de Meta y landings y su asignación a vendedores. Es automatización implementada, sin presentarla como un agente conversacional."
+          },
+          {
+            "title": "Investigar y preparar todo desde cero",
+            "body": "En nuestro CRM usamos IA para investigación y planificación de mensajes a leads. La aplicación parte del trabajo comercial que necesitamos realizar."
+          },
+          {
+            "title": "El marketing exige pasar por muchas tareas",
+            "body": "Nuestro flujo interno reúne investigación de competencia, planificación, preparación de piezas y publicación, coordinado desde Telegram."
+          }
+        ],
+        "includes": [
+          {
+            "title": "Diagnóstico del trabajo manual",
+            "body": "Identificamos qué se repite, cuánto trabajo representa y qué información usa el equipo."
+          },
+          {
+            "title": "Definición de acciones",
+            "body": "Acordamos qué puede hacer el flujo, qué herramientas conecta y cuándo debe intervenir una persona."
+          },
+          {
+            "title": "Implementación según alcance",
+            "body": "Construimos las conexiones y los agentes acordados para el proceso. El equipo de agentes depende de la necesidad de cada negocio."
+          },
+          {
+            "title": "Revisión y acompañamiento",
+            "body": "Revisamos el funcionamiento con vos y sumamos el mes de mantenimiento gratuito después de la entrega."
+          }
+        ],
+        "process": [
+          {
+            "title": "Relevar",
+            "body": "Qué tarea querés delegar, qué la inicia y dónde está la información para resolverla."
+          },
+          {
+            "title": "Elegir",
+            "body": "Una asignación puede resolverse con reglas. Investigar o preparar contenido puede requerir IA. La elección sale del proceso."
+          },
+          {
+            "title": "Construir y revisar",
+            "body": "Implementamos el alcance acordado y revisamos las acciones con el cliente antes de la entrega."
+          },
+          {
+            "title": "Acompañar",
+            "body": "Seguimos durante la entrega y el mes adicional de mantenimiento. Las siguientes automatizaciones se definen como nuevas etapas."
+          }
+        ],
+        "faqs": [
+          {
+            "question": "¿Cuánto cuesta un agente de IA?",
+            "answer": "Se presupuesta según las tareas, las conexiones y el trabajo que se busca ahorrar. No hay un precio único ni una cantidad de horas de ahorro que podamos prometer sin medir el proceso."
+          },
+          {
+            "question": "¿Qué tienen funcionando hoy?",
+            "answer": "En Synttek usamos IA en el CRM y agentes para marketing coordinados desde Telegram. En Infoprepaga implementamos entrada y asignación de leads. Sus agentes de venta por WhatsApp están previstos como una próxima etapa."
+          },
+          {
+            "question": "¿Necesito IA para automatizar mi negocio?",
+            "answer": "Depende de la tarea. Una regla de asignación o una carga entre sistemas puede resolverse sin IA. Primero entendemos el problema y después elegimos cómo implementarlo."
+          },
+          {
+            "question": "¿Qué pasa después de la entrega?",
+            "answer": "Acompañamos el proyecto de principio a fin y sumamos un mes de mantenimiento gratuito después de la entrega para revisar el funcionamiento y resolver problemas de lo desarrollado. Las ampliaciones se acuerdan según el nuevo alcance."
+          },
+          {
+            "question": "¿Puedo pagar en cuotas?",
+            "answer": "Podemos ofrecer planes de pago. Acordamos las condiciones en la propuesta de cada proyecto; no hay una financiación única para todos los casos."
+          },
+          {
+            "question": "¿Cuánto tarda y qué tengo que aportar?",
+            "answer": "Nuestros proyectos suelen llevar entre 2 y 5 semanas, según la solución. Necesitamos información del negocio, sus procesos y lo que hoy lo está frenando. El plazo concreto se acuerda después del diagnóstico."
+          }
+        ]
+      },
+      "landing-pages": {
+        "faqs": [
+          {
+            "question": "¿Desde cuánto cuesta este servicio?",
+            "answer": "Como referencia, este servicio parte de ARS 250.000. El precio final depende del alcance acordado después del diagnóstico del negocio."
+          },
+          {
+            "question": "¿Qué pasa después de la entrega?",
+            "answer": "Acompañamos el proyecto de principio a fin y sumamos un mes de mantenimiento gratuito después de la entrega para revisar el funcionamiento y resolver problemas de lo desarrollado. Las ampliaciones se acuerdan según el nuevo alcance."
+          },
+          {
+            "question": "¿Puedo pagar en cuotas?",
+            "answer": "Podemos ofrecer planes de pago. Acordamos las condiciones en la propuesta de cada proyecto; no hay una financiación única para todos los casos."
+          },
+          {
+            "question": "¿Cuánto tarda y qué tengo que aportar?",
+            "answer": "Nuestros proyectos suelen llevar entre 2 y 5 semanas, según la solución. Necesitamos información del negocio, sus procesos y lo que hoy lo está frenando. El plazo concreto se acuerda después del diagnóstico."
+          }
+        ]
+      },
+      "ecommerce": {
+        "faqs": [
+          {
+            "question": "¿Desde cuánto cuesta este servicio?",
+            "answer": "Como referencia, este servicio parte de ARS 600.000. El precio final depende del alcance acordado después del diagnóstico del negocio."
+          },
+          {
+            "question": "¿Qué pasa después de la entrega?",
+            "answer": "Acompañamos el proyecto de principio a fin y sumamos un mes de mantenimiento gratuito después de la entrega para revisar el funcionamiento y resolver problemas de lo desarrollado. Las ampliaciones se acuerdan según el nuevo alcance."
+          },
+          {
+            "question": "¿Puedo pagar en cuotas?",
+            "answer": "Podemos ofrecer planes de pago. Acordamos las condiciones en la propuesta de cada proyecto; no hay una financiación única para todos los casos."
+          },
+          {
+            "question": "¿Cuánto tarda y qué tengo que aportar?",
+            "answer": "Nuestros proyectos suelen llevar entre 2 y 5 semanas, según la solución. Necesitamos información del negocio, sus procesos y lo que hoy lo está frenando. El plazo concreto se acuerda después del diagnóstico."
+          }
+        ]
+      }
+    },
+    "posts": {
+      "cuanto-sale-una-pagina-web-en-argentina-2026": {
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Una web simple en Synttek parte de ARS 250.000. Pero antes de enviarte una propuesta necesitamos entender para qué la querés. Una landing que recibe visitas de una campaña y un sistema que reparte leads entre vendedores resuelven trabajos distintos."
+          },
+          {
+            "type": "heading",
+            "text": "Precios de partida, no paquetes cerrados"
+          },
+          {
+            "type": "paragraph",
+            "text": "Landing o web simple: desde ARS 250.000. Ecommerce: desde ARS 600.000. Software a medida: desde ARS 800.000. Los agentes de IA se presupuestan de forma personalizada, según las tareas, las conexiones y el trabajo que se busca ahorrar."
+          },
+          {
+            "type": "paragraph",
+            "text": "No publicamos una tarifa distinta de sitio corporativo sin conocer sus páginas y funciones. Si necesitás algo más amplio que una web simple, definimos ese alcance antes de fijar el presupuesto. Estos importes son referencias propias y se confirman en la propuesta."
+          },
+          {
+            "type": "heading",
+            "text": "Qué puede cambiar el presupuesto"
+          },
+          {
+            "type": "paragraph",
+            "text": "La cantidad de páginas, un catálogo o una tienda, la posibilidad de actualizar información y las conexiones con otros sistemas cambian el trabajo. Para comparar propuestas, pedí que quede claro qué incluye cada una y qué se considera una ampliación."
+          },
+          {
+            "type": "heading",
+            "text": "Dos casos que explican por qué diagnosticamos primero"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cari Turismo necesitaba una presencia digital para mostrar sus propuestas en Villa Carlos Paz. Trabajamos la marca y el sitio, y hoy seguimos asesorándola con campañas de Meta Ads. La primera necesidad era hacerse visible y presentar su oferta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Infoprepaga ya tenía consultas, pero gestionaba el negocio con Excel y procesos manuales. Ahí desarrollamos un sistema: los leads de campañas de Meta y landings se cargan y asignan automáticamente a vendedores. Presupuestar solamente una web no habría resuelto ese trabajo."
+          },
+          {
+            "type": "heading",
+            "text": "Plazos, acompañamiento y formas de pago"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nuestros proyectos suelen llevar entre 2 y 5 semanas, según la solución. El plazo concreto se acuerda después del diagnóstico. El cliente aporta información del negocio y acompañamos el desarrollo de principio a fin."
+          },
+          {
+            "type": "paragraph",
+            "text": "Después de la entrega incluimos un mes gratuito de mantenimiento para revisar el funcionamiento y resolver problemas de lo desarrollado. Si la inversión inicial es una dificultad, podemos ofrecer planes de pago; las condiciones se acuerdan para cada proyecto."
+          },
+          {
+            "type": "heading",
+            "text": "Qué necesitamos para preparar tu propuesta"
+          },
+          {
+            "type": "paragraph",
+            "text": "Contanos qué hace tu negocio, por dónde llegan las consultas y qué te está frenando. Si ya tenés una web o una planilla de trabajo, explicanos cómo la usan. Con esa información podemos separar el problema de presencia del problema de operación y proponer el primer paso."
+          },
+          {
+            "type": "serviceLink",
+            "slug": "desarrollo-web",
+            "label": "Conocer cómo trabajamos una web para tu negocio"
+          },
+          {
+            "type": "serviceLink",
+            "slug": "software-a-medida",
+            "label": "Ver el enfoque de software a medida"
+          }
+        ],
+        "title": "Cuánto sale una página web en Argentina: precios de Synttek en 2026",
+        "excerpt": "Nuestros precios de partida: landing desde ARS 250.000 y ecommerce desde ARS 600.000. Qué revisamos antes de presupuestar y cómo cambia el alcance.",
+        "dek": "Estos son valores de referencia de Synttek a diciembre de 2026, no un promedio de todas las agencias. El precio final sale del problema que vamos a resolver y del alcance que acordemos.",
+        "titleAccent": "página web",
+        "tags": [
+          "Synttek",
+          "Experiencia propia",
+          "Negocios"
+        ]
+      },
+      "necesito-una-web-para-mi-negocio": {
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Cuando alguien nos pide una web, la primera reunión es para entender el negocio. Preguntamos dónde está parado, qué lo frena, qué tarea consume tiempo y por qué cree que ocurre. La respuesta cambia la solución que proponemos."
+          },
+          {
+            "type": "heading",
+            "text": "Cuándo la web es un buen primer paso"
+          },
+          {
+            "type": "paragraph",
+            "text": "Si una persona solo puede conocerte mirando publicaciones o escribiéndote por WhatsApp, una web puede reunir la información que necesita antes de consultar. Qué ofrecés, para quién trabajás y cómo avanzar deberían poder entenderse sin una explicación tuya en cada chat."
+          },
+          {
+            "type": "paragraph",
+            "text": "En Cari Turismo el problema inicial era la falta de presencia digital. Trabajamos su marca y su sitio para presentar sus propuestas de turismo en Villa Carlos Paz. Hoy aparece en Google para su actividad. Seguimos acompañando a Cari con asesoramiento en campañas de Meta Ads para buscar leads acordes con sus paquetes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ese caso muestra una secuencia concreta: construir presencia y después seguir trabajando la captación. No es una garantía de posiciones en Google ni de ventas para cualquier negocio que publique una web."
+          },
+          {
+            "type": "heading",
+            "text": "Cuándo hay que mirar el proceso interno"
+          },
+          {
+            "type": "paragraph",
+            "text": "Infoprepaga tenía otro problema. La carga de leads, la asignación a vendedores, los reportes y los seguimientos se gestionaban manualmente con Excel. La prioridad era ordenar esa operación."
+          },
+          {
+            "type": "paragraph",
+            "text": "Desarrollamos un sistema donde los contactos que entran desde Meta y sus landings se cargan y asignan automáticamente. El cambio observado es menos trabajo manual y menor exposición a errores de carga y reparto. Si tus consultas ya llegan, pero el equipo pierde tiempo administrándolas, conviene revisar eso antes de invertir en otra página."
+          },
+          {
+            "type": "heading",
+            "text": "Qué web tiene sentido construir"
+          },
+          {
+            "type": "paragraph",
+            "text": "Una landing puede concentrar una oferta y un paso de contacto. Un sitio con más páginas puede explicar varios servicios. Un ecommerce necesita resolver la venta online. Un sistema interno organiza trabajo del equipo. La elección depende de la tarea que querés resolver, y puede combinarse por etapas."
+          },
+          {
+            "type": "heading",
+            "text": "Qué preparar para la primera reunión"
+          },
+          {
+            "type": "paragraph",
+            "text": "Traé información sobre lo que vendés, cómo te encuentran y qué pasa desde que llega una consulta hasta que la atendés. Nos sirve un ejemplo reciente de una oportunidad perdida o de una tarea que tuviste que repetir. El objetivo es entender el problema antes de elegir una herramienta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Como referencia, una landing o web simple en Synttek parte de ARS 250.000. El proyecto suele llevar entre 2 y 5 semanas según el alcance, con acompañamiento hasta la entrega y un mes gratuito de mantenimiento. Podemos conversar un plan de pago si la inversión inicial es una dificultad."
+          },
+          {
+            "type": "serviceLink",
+            "slug": "desarrollo-web",
+            "label": "Contarnos qué necesita resolver tu web"
+          },
+          {
+            "type": "serviceLink",
+            "slug": "software-a-medida",
+            "label": "Conocer el trabajo con sistemas a medida"
+          }
+        ],
+        "title": "Necesito una web para mi negocio: qué revisamos antes de construirla",
+        "excerpt": "Cómo distinguimos un problema de presencia digital de uno de operación, con los casos de Cari Turismo e Infoprepaga y las preguntas de nuestro diagnóstico.",
+        "dek": "Muchos negocios ya funcionan, pero todo pasa por Instagram, WhatsApp o una planilla. Para elegir el próximo paso necesitamos saber dónde se pierde la oportunidad o el tiempo.",
+        "titleAccent": "web para mi negocio",
+        "tags": [
+          "Synttek",
+          "Experiencia propia",
+          "Negocios"
+        ]
+      },
+      "como-automatizar-consultas-whatsapp-negocio": {
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "La pregunta inicial en Synttek es qué consume tiempo hoy. Puede ser responder, cargar el contacto, decidir quién lo atiende o volver a buscar la conversación para hacer seguimiento. Automatizar la respuesta sin ordenar los otros pasos puede dejar el problema principal intacto."
+          },
+          {
+            "type": "heading",
+            "text": "Primero, reconstruir el recorrido de una consulta"
+          },
+          {
+            "type": "paragraph",
+            "text": "En la reunión necesitamos saber de dónde llega el contacto, dónde se guarda, cómo se asigna y qué pasa después. Pedimos un ejemplo real porque una campaña que trae consultas y un equipo que no alcanza a gestionarlas requieren revisar cosas distintas."
+          },
+          {
+            "type": "paragraph",
+            "text": "Para preparar un flujo de atención conviene listar las preguntas repetidas, la información necesaria para responder y los casos que tiene que tomar una persona. Una consulta de precio, un reclamo y una negociación no deberían tratarse como si fueran lo mismo."
+          },
+          {
+            "type": "heading",
+            "text": "Infoprepaga: qué ya automatizamos"
+          },
+          {
+            "type": "paragraph",
+            "text": "Infoprepaga gestionaba el negocio con Excel y procesos manuales de carga, asignación, reportes y seguimiento. Desarrollamos un sistema a medida donde los leads que entran desde campañas de Meta y sus landings se cargan y asignan automáticamente a vendedores."
+          },
+          {
+            "type": "paragraph",
+            "text": "El sistema ahorra tareas que antes se hacían a mano y reduce la exposición a errores de carga y reparto. No tenemos una medición publicada de horas ahorradas para presentar como resultado cuantificado."
+          },
+          {
+            "type": "heading",
+            "text": "Qué está previsto para WhatsApp"
+          },
+          {
+            "type": "paragraph",
+            "text": "La siguiente etapa prevista para Infoprepaga es sumar agentes de venta internos que atiendan WhatsApp y ayuden con la prospección. Esa parte todavía es una evolución planeada; no la presentamos como una implementación terminada."
+          },
+          {
+            "type": "paragraph",
+            "text": "La diferencia importa al evaluar una propuesta: automatizar el registro y reparto de leads no es lo mismo que dar a un agente acceso a información y capacidad para actuar en una conversación. Cada alcance tiene que quedar definido y revisarse con casos reales."
+          },
+          {
+            "type": "heading",
+            "text": "Cuándo usar reglas y cuándo evaluar IA"
+          },
+          {
+            "type": "paragraph",
+            "text": "Si el trabajo es cargar un dato y asignarlo según una regla conocida, puede resolverse sin IA. Si requiere interpretar preguntas o consultar información del negocio, evaluamos un agente. También definimos qué debe pasar si falta información o la consulta necesita criterio humano."
+          },
+          {
+            "type": "heading",
+            "text": "Cómo empezar con tu negocio"
+          },
+          {
+            "type": "paragraph",
+            "text": "Contanos qué canales usás, qué tareas se repiten y dónde se traban las consultas. Revisamos el estado actual y proponemos el primer proceso a resolver. Los agentes se presupuestan según alcance; no prometemos un ahorro de horas sin conocer y medir el trabajo."
+          },
+          {
+            "type": "serviceLink",
+            "slug": "automatizaciones",
+            "label": "Revisar qué conviene automatizar primero"
+          },
+          {
+            "type": "serviceLink",
+            "slug": "software-a-medida",
+            "label": "Ver cómo ordenamos la gestión de leads"
+          }
+        ],
+        "title": "Cómo automatizar consultas de WhatsApp: empezar por el proceso",
+        "excerpt": "Qué ordenar antes de sumar un agente: entrada de leads, asignación y seguimiento. Lo implementado en Infoprepaga y su próxima etapa prevista.",
+        "dek": "Si el equipo copia consultas a Excel y las reparte a mano, responder mensajes es solo una parte del trabajo. Antes de automatizar WhatsApp necesitamos entender ese recorrido completo.",
+        "titleAccent": "consultas de WhatsApp",
+        "tags": [
+          "Synttek",
+          "Experiencia propia",
+          "Negocios"
+        ]
+      },
+      "agente-ia-para-negocios-argentina": {
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "Soy Nicolás Espin, fundador de Synttek y desarrollador full stack. Cuando evaluamos un agente para un negocio, empezamos por la tarea: qué se repite, qué información necesita y qué acción debería realizar. En nuestra propia operación ya tenemos aplicaciones concretas."
+          },
+          {
+            "type": "heading",
+            "text": "Cómo usamos IA en el CRM de Synttek"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nuestro CRM usa IA para avisos, cargas, investigación y planificación de mensajes a leads. Son tareas dentro del proceso comercial: reunir información y preparar el siguiente contacto con más contexto."
+          },
+          {
+            "type": "paragraph",
+            "text": "Eso no significa que cualquier negocio tenga que copiar nuestro CRM. Primero hay que revisar de dónde vienen sus datos, qué hace el equipo con ellos y qué tarea le conviene delegar. La herramienta tiene que encajar con la operación."
+          },
+          {
+            "type": "heading",
+            "text": "Un equipo de marketing coordinado desde Telegram"
+          },
+          {
+            "type": "paragraph",
+            "text": "También tenemos un equipo de agentes que investiga a la competencia, planifica contenido, prepara posteos y carruseles y los publica automáticamente en redes. El recorrido se activa a partir de un mensaje por Telegram."
+          },
+          {
+            "type": "paragraph",
+            "text": "Es un uso interno de Synttek, no una promesa de que un agente puede resolver cualquier tarea de marketing. En una implementación para un cliente necesitamos acordar los canales, la información de marca, las acciones permitidas y qué revisión humana corresponde antes de publicar."
+          },
+          {
+            "type": "heading",
+            "text": "Automatización y agente no son el mismo alcance"
+          },
+          {
+            "type": "paragraph",
+            "text": "En Infoprepaga construimos un sistema donde los leads de campañas de Meta y landings se cargan y asignan automáticamente a vendedores. Esa parte del trabajo ya está implementada. Puede explicarse como automatización de la operación sin atribuirle una conversación con IA que todavía no entregamos."
+          },
+          {
+            "type": "paragraph",
+            "text": "Los agentes de venta para atender WhatsApp y prospectar contactos son una próxima etapa prevista para ese negocio. Separar lo que funciona hoy de lo planeado permite discutir el proyecto con expectativas claras."
+          },
+          {
+            "type": "heading",
+            "text": "Qué necesitamos saber antes de presupuestar"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nos reunimos para entender dónde está parado el negocio, qué lo está frenando y qué tarea consume tiempo. Después definimos qué información necesita el agente, qué sistemas debe usar y hasta dónde puede actuar. Si el proceso se resuelve con reglas, no hace falta sumar IA por obligación."
+          },
+          {
+            "type": "paragraph",
+            "text": "El presupuesto es personalizado porque cambia el trabajo a resolver y el ahorro que se busca. No hay una tarifa única ni una cifra de horas recuperadas válida para todos. Para evaluar el resultado, proponemos partir de las tareas y del tiempo que hoy requieren."
+          },
+          {
+            "type": "paragraph",
+            "text": "Acompañamos el desarrollo hasta la entrega y sumamos un mes gratuito de mantenimiento para revisar el funcionamiento y resolver problemas. El alcance y el plazo se acuerdan después del diagnóstico."
+          },
+          {
+            "type": "serviceLink",
+            "slug": "automatizaciones",
+            "label": "Conocer nuestro trabajo con automatizaciones y agentes"
+          },
+          {
+            "type": "serviceLink",
+            "slug": "software-a-medida",
+            "label": "Ordenar la operación antes de sumar agentes"
+          }
+        ],
+        "title": "Agentes de IA para negocios: cómo los usamos en Synttek",
+        "excerpt": "Nuestra experiencia con IA en el CRM y un equipo de agentes de marketing coordinado desde Telegram. Qué revisar antes de aplicarlo en otro negocio.",
+        "dek": "Usamos IA en nuestra operación para investigación, planificación y marketing. Esa experiencia sirve para explicar qué trabajo delegamos y por qué cada negocio necesita su propio alcance.",
+        "titleAccent": "Agentes de IA",
+        "tags": [
+          "Synttek",
+          "Experiencia propia",
+          "Negocios"
+        ]
+      }
+    },
+    "author": {
+      "role": "Fundador · Full stack",
+      "bio": "Soy Nicolás Espin, fundador de Synttek y desarrollador full stack. Trabajo con negocios que ya funcionan y necesitan una web, ordenar su operación o automatizar tareas. Estos artículos parten del diagnóstico con clientes y de los sistemas que construimos y usamos."
+    },
+    "cari": {
+      "short": "Marca y sitio web para dar presencia digital a Cari Turismo en Villa Carlos Paz, con acompañamiento actual en campañas de Meta Ads.",
+      "long": "Cari Turismo necesitaba hacerse visible y presentar sus paquetes turísticos. Trabajamos su marca y su sitio web en Villa Carlos Paz. Hoy aparece en Google para su actividad y seguimos asesorando sus campañas de Meta Ads para buscar consultas más alineadas con sus propuestas. El sitio organiza excursiones y accesos a WhatsApp según la experiencia que está evaluando cada persona.",
+      "heroTitle": "De no tener presencia a mostrar sus propuestas turísticas",
+      "heroDescription": "La marca y la web fueron el primer paso para que Cari Turismo pudiera presentar su actividad en Villa Carlos Paz. Hoy seguimos acompañando la captación con asesoramiento en Meta Ads.",
+      "context": "El problema inicial de Cari era la falta de presencia digital. Antes de construir la web necesitábamos entender cómo presentar su actividad y sus propuestas de turismo en Villa Carlos Paz.",
+      "challenge": "Dar a conocer la agencia y hacer que cada propuesta tuviera información suficiente antes de iniciar una conversación. La marca y la web tenían que ayudar a presentar el negocio, no solamente mostrar un listado de excursiones.",
+      "strategy": "Trabajamos la marca y la presencia web como primera etapa. Organizamos las experiencias con su propio contexto y un acceso a WhatsApp desde la propuesta que la persona está mirando. El acompañamiento comercial continúa con asesoramiento en Meta Ads.",
+      "results": "Cari Turismo hoy tiene una marca y un sitio donde presentar sus propuestas, y aparece en Google para su actividad en Carlos Paz. Seguimos asesorándola con campañas de Meta Ads orientadas a conseguir consultas más alineadas con sus paquetes."
     }
   }
 }

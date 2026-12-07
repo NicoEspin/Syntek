@@ -1,3 +1,5 @@
+import { editorial } from "@/data/editorial";
+
 const DEFAULT_LOCALE = "es";
 
 const localizedText = (es, en) => ({ es, en });
@@ -160,14 +162,8 @@ const projectEntries = [
     services: ["Diseño UX/UI", "Desarrollo Web", "Animaciones Web", "SEO"],
     tags: ["Next.js", "TypeScript", "Tailwind CSS", "GSAP", "WhatsApp", "SEO"],
     description: {
-      short: localizedText(
-        "Sitio editorial para una agencia de turismo en Villa Carlos Paz, pensado para explorar excursiones y abrir consultas contextuales por WhatsApp.",
-        "Editorial website for a travel agency in Villa Carlos Paz, designed to explore excursions and start contextual WhatsApp inquiries.",
-      ),
-      long: localizedText(
-        "Cari Turismo organiza excursiones, city tours y traslados desde una experiencia editorial orientada a la decisión. Las rutas de experiencias estáticas, los accesos a WhatsApp según cada propuesta y una estructura mobile-first ayudan a que la información importante aparezca en contexto. La implementación incorpora metadata, datos estructurados y sitemap para sostener una base técnica clara.",
-        "Cari Turismo organizes excursions, city tours and transfers through an editorial experience built around decision-making. Static experience routes, WhatsApp access tailored to each offer and a mobile-first structure bring key information into context. The implementation includes metadata, structured data and a sitemap for a clear technical foundation.",
-      ),
+      short: localizedText(editorial.es.cari.short, editorial.en.cari.short),
+      long: localizedText(editorial.es.cari.long, editorial.en.cari.long),
     },
     coverImage: "/projects/cari-turismo/cover.webp",
     heroImage: "/projects/cari-turismo/hero.webp",
@@ -184,14 +180,8 @@ const projectEntries = [
       hero: {
         eyebrow: localizedText("Caso de estudio", "Case study"),
         backLabel: localizedText("Ver proyectos", "View projects"),
-        title: localizedText(
-          "Una forma más clara de elegir una experiencia",
-          "A clearer way to choose an experience",
-        ),
-        description: localizedText(
-          "Un sitio editorial para descubrir excursiones, evaluar opciones y abrir una consulta por WhatsApp con el contexto de cada propuesta.",
-          "An editorial website to discover excursions, compare options and start a WhatsApp inquiry with each offer's context.",
-        ),
+        title: localizedText(editorial.es.cari.heroTitle, editorial.en.cari.heroTitle),
+        description: localizedText(editorial.es.cari.heroDescription, editorial.en.cari.heroDescription),
         imageAlt: localizedText(
           "Vista del sitio de Cari Turismo con propuestas de excursiones.",
           "Cari Turismo website view featuring excursion options.",
@@ -207,24 +197,15 @@ const projectEntries = [
       },
       context: {
         title: localizedText("El contexto", "The context"),
-        body: localizedText(
-          "Una agencia de turismo necesita explicar experiencias distintas sin convertir la navegación en un listado plano. Cada persona llega con preguntas concretas: qué hacer, cuánto tiempo lleva y cómo consultar.",
-          "A travel agency needs to explain different experiences without turning navigation into a flat list. Each visitor arrives with specific questions: what to do, how long it takes and how to ask.",
-        ),
+        body: localizedText(editorial.es.cari.context, editorial.en.cari.context),
       },
       challenge: {
         title: localizedText("El desafío", "The challenge"),
-        body: localizedText(
-          "Ordenar la exploración para que la información ayude a decidir antes de iniciar una conversación. No se trataba de sumar pantallas, sino de dar contexto a cada excursión y a cada contacto.",
-          "Organize exploration so information helps people decide before starting a conversation. The work was not about adding screens, but giving each excursion and contact point the right context.",
-        ),
+        body: localizedText(editorial.es.cari.challenge, editorial.en.cari.challenge),
       },
       strategy: {
         title: localizedText("La estrategia", "The strategy"),
-        body: localizedText(
-          "La arquitectura prioriza rutas estáticas de excursiones y una jerarquía que acompaña el recorrido: descubrir, explorar, confiar y decidir. WhatsApp aparece como una continuación de la propuesta que la persona ya está evaluando.",
-          "The architecture prioritizes static excursion routes and a hierarchy that follows the journey: discover, explore, trust and decide. WhatsApp appears as a continuation of the offer the visitor is already considering.",
-        ),
+        body: localizedText(editorial.es.cari.strategy, editorial.en.cari.strategy),
       },
       solution: {
         title: localizedText("La solución", "The solution"),
@@ -247,10 +228,7 @@ const projectEntries = [
       },
       results: {
         title: localizedText("El resultado", "The result"),
-        body: localizedText(
-          "Una presencia digital que convierte el catálogo en un recorrido de descubrimiento y deja el canal de consulta dentro del momento de decisión.",
-          "A digital presence that turns a catalog into a discovery journey and keeps the inquiry channel inside the decision moment.",
-        ),
+        body: localizedText(editorial.es.cari.results, editorial.en.cari.results),
       },
       cta: {
         title: localizedText("¿Tu servicio también necesita contexto antes del contacto?", "Does your service also need context before contact?"),
@@ -263,7 +241,7 @@ const projectEntries = [
       relatedArticleSlugs: ["cuanto-sale-una-pagina-web-en-argentina-2026"],
     },
     localLanding: "villa-carlos-paz",
-    updatedAt: "2026-03-18T09:30:00.000Z",
+    updatedAt: "2026-12-07",
   },
 
   {

@@ -5,11 +5,11 @@ import { routing } from "@/i18n/routing";
 import { getCanonicalUrl, getLanguageAlternates } from "@/lib/seo";
 
 const staticRoutes = {
-  home: "2026-11-13",
+  home: "2026-12-07",
   projects: "2026-04-09T20:36:11.080Z",
-  blogs: "2026-06-24T00:00:00.000Z",
+  blogs: "2026-12-07",
   servicesIndex: "2026-05-26T00:00:00.000Z",
-  about: "2026-05-25T00:00:00.000Z",
+  about: "2026-12-07",
   contact: "2026-05-25T00:00:00.000Z",
   villaCarlosPaz: "2026-11-16",
   cordoba: "2026-05-25T00:00:00.000Z",
@@ -136,7 +136,7 @@ export default function sitemap() {
 
       routes.push({
         url: getCanonicalUrl(locale, path),
-        lastModified: post.date,
+        lastModified: post.updatedAt ?? post.date,
         changeFrequency: "monthly",
         priority: 0.65,
         alternates: {

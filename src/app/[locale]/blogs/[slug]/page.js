@@ -85,6 +85,7 @@ export default async function BlogPostPage({ params }) {
       url: shareUrl,
       image: `${SITE_ORIGIN}${post.image.src}`,
       datePublished: post.date,
+      dateModified: post.updatedAt ?? post.date,
       authorName: post.author.name,
       authorUrl: post.author.url,
       authorSameAs: post.author.sameAs,

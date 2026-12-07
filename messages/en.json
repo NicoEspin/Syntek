@@ -411,10 +411,10 @@
       "titleHighlight": "system that works",
       "stepLabel": "Step",
       "steps": [
-        { "number": "01", "category": "Diagnosis", "title": "We find the friction.", "description": "We detect where inquiries, time and opportunities are lost. We analyze your channels, processes and tools before proposing a solution.", "outcome": "Opportunity map" },
-        { "number": "02", "category": "Strategy", "title": "We define the right move.", "description": "We prioritize what the business actually needs: a landing page, an ecommerce, an automation or an internal system.", "outcome": "Project roadmap" },
+        { "number": "01", "category": "Diagnosis", "title": "We find the friction.", "description": "We meet to understand where the business stands, what holds it back, what takes time and why you think it happens.", "outcome": "Opportunity map" },
+        { "number": "02", "category": "Strategy", "title": "We define the right move.", "description": "If the problem is visibility or inquiries, we evaluate a website and content. If it is operational, we define a system or automation.", "outcome": "Project roadmap" },
         { "number": "03", "category": "Design & development", "title": "We make it real.", "description": "We design, build and integrate every piece with a focus on clarity, conversion, performance and scalability.", "outcome": "System ready to operate" },
-        { "number": "04", "category": "Launch & improve", "title": "We make it grow.", "description": "We publish, measure results and improve the system with the business already up and running.", "outcome": "Continuous evolution" }
+        { "number": "04", "category": "Launch & improve", "title": "We support delivery.", "description": "We review the delivered work with you and include a free month of maintenance to check operation and resolve issues.", "outcome": "One maintenance month included" }
       ],
       "visual": {
         "frictionNodes": ["Inquiries", "WhatsApp", "Forms", "Website", "Manual tasks", "Spreadsheets"],
@@ -438,12 +438,12 @@
       "items": [
         { "question": "Do I need a website if I already sell on Instagram?", "answer": "Instagram helps you showcase your work, but it doesn't always convert: a lot of people search on Google, want clear pricing, or compare you to others before messaging you. A website organizes that part and makes Instagram work better — it doesn't replace it." },
         { "question": "What's better: a website, landing page, ecommerce or digital catalog?", "answer": "It depends on your goal. If you need to capture inquiries from a specific campaign, a landing page. If you want to sell online, an ecommerce. If you want to show your full offering without charging online, a digital catalog. During the diagnosis we tell you which one makes sense for your business." },
-        { "question": "How much does a website cost in Argentina in 2026?", "answer": "It varies with scope: a simple landing page isn't the same as an ecommerce or a custom system. We put together a proposal with a clear price after the diagnosis — no surprises, no generic packages." },
+        { "question": "How much does a website cost in Argentina in 2026?", "answer": "As Synttek references: landing pages or simple websites from ARS 250,000, ecommerce from ARS 600,000 and custom software from ARS 800,000. AI agents are quoted individually. We confirm scope and price after discovery and can offer payment plans." },
         { "question": "Can you connect the website to WhatsApp?", "answer": "Yes. It's one of the most requested automations: forms that go straight to your WhatsApp, quick-contact buttons and flows that organize the inquiry before someone even messages you." },
-        { "question": "Can I update my website without knowing how to code?", "answer": "Yes, we work with simple panels so you can change text, prices or images without depending on us for every detail." },
-        { "question": "Do you work with businesses in Córdoba and Argentina?", "answer": "Yes. We're based in Villa Carlos Paz and work with businesses and companies in Córdoba and across Argentina, remotely or in person depending on the project." },
+        { "question": "Can I update my website without knowing how to code?", "answer": "If you need to update text, prices or images, we define that during discovery and include it in the scope. Not every website needs the same management panel." },
+        { "question": "Do you work with businesses in Córdoba and Argentina?", "answer": "Yes. We have worked through referrals and received inquiries from Córdoba and Villa Carlos Paz. Location does not limit the project: we coordinate meetings and work with business information." },
         { "question": "Do you also build automations or internal systems?", "answer": "Yes. Besides websites and ecommerce, we build custom software, dashboards, simple CRMs and automations to organize internal processes." },
-        { "question": "How long does a professional web project take?", "answer": "A landing page can be ready in a few weeks; an ecommerce or custom system takes longer depending on scope. During the strategy stage we give you a concrete timeline." }
+        { "question": "How long does a professional web project take?", "answer": "Our projects usually take 2 to 5 weeks depending on the solution. We agree the timeline after discovery and include a free month of maintenance after delivery." }
       ]
     },
     "localAreas": {
@@ -1113,7 +1113,7 @@
     "includesTitle": "What is included",
     "approachTitle": "Approach",
     "processTitle": "How we work",
-    "processSubtitle": "Each service becomes a clear journey with visual judgment, commercial focus and serious technical execution.",
+    "processSubtitle": "We meet to understand what holds the business back, agree scope and support delivery plus an additional maintenance month.",
     "projectsTitle": "Related projects",
     "projectsHeading": "Selected work that shows how we think, design and build.",
     "projectsHeadingLine1": "Related",
@@ -1145,7 +1145,7 @@
     "hero": {
       "eyebrow": "VILLA CARLOS PAZ · CÓRDOBA · SINCE 2025",
       "headline": "We're not just another agency.\nWe're the team that diagnoses\nwhat <hl>your business needs\nand builds it.</hl>",
-      "paragraph": "Most agencies sell you a service. We ask what problem you have. The answer could be a website, custom software, an AI agent or visual content — or all of it together. All from the same team, all connected."
+      "paragraph": "We work with established businesses that rely on Instagram and WhatsApp or manage everything in Excel. The first meeting is about understanding what holds them back. That determines the solution: a website, a custom system or AI agents."
     },
     "growthSystem": {
       "eyebrow": "THE SYSTEM",
@@ -1181,9 +1181,9 @@
     "philosophy": {
       "title": "Diagnosis first. <hl>Solution second.</hl>",
       "paragraphs": [
-        "We don't start with the service. We start with the problem. What you're losing, what's eating your time, what's holding your growth back. The solution comes from there.",
-        "We use the most modern technical stack on the market — Next.js, React, n8n, AI agents — not because it's trendy, but because it builds things that last and scale.",
-        "We don't use WordPress. We don't outsource. What we design is what we deliver."
+        "First, we ask where the business stands, what holds it back, what takes time and why the client thinks it happens. A low-converting landing page and a disorganized business need different solutions.",
+        "For Cari Turismo, we worked on the brand and website and continue advising on Meta Ads campaigns. For Infoprepaga, we developed a system receiving campaign and landing-page leads and assigning them automatically to sellers.",
+        "We support each development through delivery and include a free maintenance month to check operation and resolve issues. Scope and timing are agreed after discovery."
       ]
     },
     "team": {
@@ -1191,9 +1191,9 @@
       "title": "Two people. <hl>The whole stack.</hl>",
       "members": [
         {
-          "name": "Nicolás Espín",
-          "role": "Founder · Development & Strategy",
-          "bio": "Web development, custom software and AI agents. I handle the full cycle: architecture, implementation and delivery.",
+          "name": "Nicolás Espin",
+          "role": "Founder · Full-stack developer",
+          "bio": "I am Nicolás Espin. At Synttek, I work from business discovery through development and delivery of websites, custom systems and automations. We also use AI in our CRM and internal marketing process.",
           "tags": ["Next.js", "Node.js", "n8n", "AI"]
         },
         {
@@ -1208,7 +1208,7 @@
       "title": "Tell us <hl>where you're at</hl>.",
       "subtitle": "We'll tell you what's worth building first.",
       "cta": "Talk on WhatsApp →",
-      "note": "We reply in under 2 hours. No commitment."
+      "note": "We arrange a meeting to understand your business."
     },
     "breadcrumbCurrent": "About us"
   },
@@ -1424,6 +1424,676 @@
       "projects": "Projects",
       "blog": "Blog",
       "contact": "Contact"
+    }
+  },
+  "Editorial": {
+    "services": {
+      "desarrollo-web": {
+        "shortLabel": "Web Development",
+        "eyebrow": "For established businesses",
+        "title": "A website customers can find beyond Instagram",
+        "description": "If every inquiry starts with explaining the same things on WhatsApp, you need somewhere to show what you do and how to buy. We review your business first, then define what the website should solve.",
+        "metaTitle": "Web development for businesses | Synttek",
+        "metaDescription": "Websites for businesses relying on Instagram and WhatsApp. Discovery, design and development with support and one month of maintenance included.",
+        "heroPoints": [
+          "Discovery before quoting",
+          "Clear information before the first inquiry",
+          "One month of maintenance included"
+        ],
+        "idealFor": [
+          "Businesses already selling but only visible on social media",
+          "Companies repeating their introduction on WhatsApp",
+          "Teams needing to distinguish sales problems from operational ones"
+        ],
+        "approachTitle": "Cari Turismo: brand, website and ongoing support",
+        "approachBody": "Cari needed visibility as a travel agency in Villa Carlos Paz. We worked on its brand and website to present its offers. It now appears on Google for its activity, and we continue advising on Meta Ads campaigns to seek inquiries better matched to its packages.",
+        "stack": [
+          "Cari Turismo brand and website",
+          "Excursions in their own context",
+          "WhatsApp contact from the offers",
+          "Advice on Meta Ads campaigns"
+        ],
+        "problems": [
+          {
+            "title": "You are hard to find beyond social media",
+            "body": "Someone referred to you needs to understand your offer without browsing posts or asking you for every detail in chat."
+          },
+          {
+            "title": "Every inquiry starts from scratch",
+            "body": "We organize services, questions and contact options so prospects arrive at the conversation with context."
+          },
+          {
+            "title": "The problem may be elsewhere",
+            "body": "If inquiries already arrive but get lost during entry or assignment, we review the process. You may need a system alongside the website."
+          }
+        ],
+        "includes": [
+          {
+            "title": "Business discovery",
+            "body": "We meet to understand what holds the business back and what takes time before proposing a solution."
+          },
+          {
+            "title": "Information that represents you",
+            "body": "We work with your facts and examples to explain your business in your own words."
+          },
+          {
+            "title": "Design and development",
+            "body": "We build the agreed website with a clear path from mobile browsing to an inquiry."
+          },
+          {
+            "title": "Supported delivery",
+            "body": "We review the delivered work with you and include a free month of maintenance to check operation and resolve issues."
+          }
+        ],
+        "process": [
+          {
+            "title": "Understand",
+            "body": "A low-converting landing page and a disorganized business need different diagnoses. We identify what is happening first."
+          },
+          {
+            "title": "Define",
+            "body": "We agree what the website should solve, the information we need and what the quote includes."
+          },
+          {
+            "title": "Build",
+            "body": "We design and develop using your business information. Projects usually take 2 to 5 weeks depending on scope."
+          },
+          {
+            "title": "Support",
+            "body": "We stay through delivery and the additional maintenance month. If another need emerges, we define the next stage."
+          }
+        ],
+        "faqs": [
+          {
+            "question": "How much does a website cost?",
+            "answer": "As a Synttek reference, a landing page or simple website starts at ARS 250,000. Other pages, integrations or features are quoted by scope. This is our starting price, not a market average."
+          },
+          {
+            "question": "Does the website guarantee a top Google ranking?",
+            "answer": "No. We work on structure and content so the website is accessible and describes your business. Google decides indexing and rankings."
+          },
+          {
+            "question": "What happens after delivery?",
+            "answer": "We support the project from start to finish and include one free month of maintenance after delivery to check operation and resolve issues in the delivered work. Extensions are agreed under a new scope."
+          },
+          {
+            "question": "Can I pay in installments?",
+            "answer": "We can offer payment plans. Terms are agreed in each project proposal; there is no single financing arrangement for every case."
+          },
+          {
+            "question": "How long does it take and what do I need to provide?",
+            "answer": "Our projects usually take 2 to 5 weeks, depending on the solution. We need information about your business, its processes and the current bottleneck. The specific timeline is agreed after discovery."
+          }
+        ]
+      },
+      "software-a-medida": {
+        "shortLabel": "Custom Software",
+        "eyebrow": "When Excel takes too much of your time",
+        "title": "Custom software beyond spreadsheets",
+        "description": "If you enter leads, distribute contacts and prepare reports in spreadsheets, we review how your team works and build a system around that process. Infoprepaga already uses a solution developed by Synttek.",
+        "metaTitle": "Custom software to replace spreadsheets | Synttek",
+        "metaDescription": "Systems for businesses managing leads, assignments and follow-up in Excel. Learn about our Infoprepaga work and how we diagnose the problem.",
+        "heroPoints": [
+          "Processes before screens",
+          "Campaign and landing-page leads in one system",
+          "Automatic assignment to sellers"
+        ],
+        "idealFor": [
+          "Established businesses relying on Excel",
+          "Teams entering and distributing leads manually",
+          "Companies needing organized operations before adding AI"
+        ],
+        "approachTitle": "Infoprepaga: from Excel to a working system",
+        "approachBody": "Infoprepaga managed the business in Excel, with manual lead entry, seller assignment, reporting and follow-up. We developed a system where contacts from Meta campaigns and landing pages are entered and assigned automatically. The team saves entry and distribution work and reduces exposure to manual errors. WhatsApp handling with sales agents is a planned next stage.",
+        "stack": [
+          "Delivered case: Infoprepaga",
+          "Leads entering from Meta and landing pages",
+          "Automatic assignment to sellers",
+          "Planned next stage: WhatsApp sales agents"
+        ],
+        "problems": [
+          {
+            "title": "Entering the same data in several places",
+            "body": "If each lead requires copying and distributing information, volume adds administration. At Infoprepaga, we automated entry and assignment."
+          },
+          {
+            "title": "Follow-up depends on remembering",
+            "body": "We review how contacts are recorded, who takes them and how their status is checked to organize work in a shared system."
+          },
+          {
+            "title": "Tools are added without solving the process",
+            "body": "Before adding a feature or agent, we need to understand where time is being lost and what should change."
+          }
+        ],
+        "includes": [
+          {
+            "title": "Operational review",
+            "body": "We understand tasks, existing tools and manual steps holding the team back."
+          },
+          {
+            "title": "Agreed scope",
+            "body": "We define which process to solve first and the functions that first version needs."
+          },
+          {
+            "title": "System and integrations",
+            "body": "We build the agreed solution and connections, such as the lead entry and assignment already implemented at Infoprepaga."
+          },
+          {
+            "title": "Delivery and review",
+            "body": "We support the client through delivery and an additional free month of maintenance."
+          }
+        ],
+        "process": [
+          {
+            "title": "Listen to the team",
+            "body": "What they do today, what takes time and what they believe causes the problem."
+          },
+          {
+            "title": "Prioritize",
+            "body": "We agree the first solution and scope before quoting later stages."
+          },
+          {
+            "title": "Develop",
+            "body": "We build around the reviewed process. Timing depends on the agreed scope."
+          },
+          {
+            "title": "Review and evolve",
+            "body": "We check operation with the client and distinguish maintenance from new features."
+          }
+        ],
+        "faqs": [
+          {
+            "question": "What is the starting price for custom software?",
+            "answer": "Our custom software projects start at ARS 800,000. The quote depends on the process, functions and integrations agreed after discovery."
+          },
+          {
+            "question": "Does Infoprepaga already handle WhatsApp with AI?",
+            "answer": "The implemented work is the management system with automatic lead entry and assignment. WhatsApp sales and prospecting agents are a planned next stage."
+          },
+          {
+            "question": "What happens after delivery?",
+            "answer": "We support the project from start to finish and include one free month of maintenance after delivery to check operation and resolve issues in the delivered work. Extensions are agreed under a new scope."
+          },
+          {
+            "question": "Can I pay in installments?",
+            "answer": "We can offer payment plans. Terms are agreed in each project proposal; there is no single financing arrangement for every case."
+          },
+          {
+            "question": "How long does it take and what do I need to provide?",
+            "answer": "Our projects usually take 2 to 5 weeks, depending on the solution. We need information about your business, its processes and the current bottleneck. The specific timeline is agreed after discovery."
+          }
+        ]
+      },
+      "automatizaciones": {
+        "shortLabel": "Automations and AI agents",
+        "eyebrow": "Built around your repeated tasks",
+        "title": "Automations and AI agents",
+        "description": "First we look at the time-consuming task and the information it needs. Then we decide whether connecting systems is enough or an agent makes sense. At Synttek, we already use AI in our CRM and marketing process.",
+        "metaTitle": "Business automations and AI agents | Synttek",
+        "metaDescription": "Automations and AI agents scoped around your operation. See the workflows we use at Synttek and the Infoprepaga lead-assignment case.",
+        "heroPoints": [
+          "Review of tasks and tools",
+          "Internal experience with CRM and marketing",
+          "Scope defined by the work to solve"
+        ],
+        "idealFor": [
+          "Teams repeating data entry, notifications and research",
+          "Businesses with data spread across tools",
+          "Companies evaluating AI for a specific process"
+        ],
+        "approachTitle": "We use it in our own operation",
+        "approachBody": "Our CRM uses AI for notifications, data entry, research and planning messages to leads. We also have a marketing agent team: it researches competitors, plans content, prepares posts and carousels and publishes them to social media from a Telegram message. These are internal Synttek uses. For another business, we first review its channels, information and the actions it wants to delegate.",
+        "stack": [
+          "Internal CRM with AI for research and planning",
+          "Marketing agents activated through Telegram",
+          "Social content preparation and publishing",
+          "Infoprepaga: automatic lead entry and assignment"
+        ],
+        "problems": [
+          {
+            "title": "Copying and distributing contacts manually",
+            "body": "At Infoprepaga, we solved lead entry from Meta and landing pages and assignment to sellers. This is delivered automation, without presenting it as a conversational agent."
+          },
+          {
+            "title": "Researching and preparing everything from scratch",
+            "body": "In our CRM, we use AI for research and planning messages to leads. The application starts with the sales work we need to do."
+          },
+          {
+            "title": "Marketing involves moving through many tasks",
+            "body": "Our internal workflow brings together competitor research, planning, asset preparation and publishing, coordinated through Telegram."
+          }
+        ],
+        "includes": [
+          {
+            "title": "Review of manual work",
+            "body": "We identify repeated tasks, the work they represent and the information the team uses."
+          },
+          {
+            "title": "Action definition",
+            "body": "We agree what the workflow can do, which tools it connects and when a person should intervene."
+          },
+          {
+            "title": "Implementation by scope",
+            "body": "We build the agreed connections and agents for the process. The agent team depends on each business need."
+          },
+          {
+            "title": "Review and support",
+            "body": "We review operation with you and include the free maintenance month after delivery."
+          }
+        ],
+        "process": [
+          {
+            "title": "Review",
+            "body": "The task you want to delegate, what starts it and where its information lives."
+          },
+          {
+            "title": "Choose",
+            "body": "Assignment may be solved with rules. Research or preparing content may need AI. The process determines the choice."
+          },
+          {
+            "title": "Build and review",
+            "body": "We implement the agreed scope and review actions with the client before delivery."
+          },
+          {
+            "title": "Support",
+            "body": "We stay through delivery and the additional maintenance month. Further automations are defined as new stages."
+          }
+        ],
+        "faqs": [
+          {
+            "question": "How much does an AI agent cost?",
+            "answer": "It is quoted according to tasks, connections and the work it is intended to save. There is no single price or number of hours saved we can promise without measuring the process."
+          },
+          {
+            "question": "What is running today?",
+            "answer": "At Synttek, we use AI in our CRM and marketing agents coordinated through Telegram. At Infoprepaga, we implemented lead entry and assignment. Its WhatsApp sales agents are planned as a next stage."
+          },
+          {
+            "question": "Do I need AI to automate my business?",
+            "answer": "It depends on the task. An assignment rule or moving data between systems may not need AI. We understand the problem first and then choose how to implement it."
+          },
+          {
+            "question": "What happens after delivery?",
+            "answer": "We support the project from start to finish and include one free month of maintenance after delivery to check operation and resolve issues in the delivered work. Extensions are agreed under a new scope."
+          },
+          {
+            "question": "Can I pay in installments?",
+            "answer": "We can offer payment plans. Terms are agreed in each project proposal; there is no single financing arrangement for every case."
+          },
+          {
+            "question": "How long does it take and what do I need to provide?",
+            "answer": "Our projects usually take 2 to 5 weeks, depending on the solution. We need information about your business, its processes and the current bottleneck. The specific timeline is agreed after discovery."
+          }
+        ]
+      },
+      "landing-pages": {
+        "faqs": [
+          {
+            "question": "What is the starting price?",
+            "answer": "As a reference, this service starts at ARS 250,000. The final price depends on the scope agreed after business discovery."
+          },
+          {
+            "question": "What happens after delivery?",
+            "answer": "We support the project from start to finish and include one free month of maintenance after delivery to check operation and resolve issues in the delivered work. Extensions are agreed under a new scope."
+          },
+          {
+            "question": "Can I pay in installments?",
+            "answer": "We can offer payment plans. Terms are agreed in each project proposal; there is no single financing arrangement for every case."
+          },
+          {
+            "question": "How long does it take and what do I need to provide?",
+            "answer": "Our projects usually take 2 to 5 weeks, depending on the solution. We need information about your business, its processes and the current bottleneck. The specific timeline is agreed after discovery."
+          }
+        ]
+      },
+      "ecommerce": {
+        "faqs": [
+          {
+            "question": "What is the starting price?",
+            "answer": "As a reference, this service starts at ARS 600,000. The final price depends on the scope agreed after business discovery."
+          },
+          {
+            "question": "What happens after delivery?",
+            "answer": "We support the project from start to finish and include one free month of maintenance after delivery to check operation and resolve issues in the delivered work. Extensions are agreed under a new scope."
+          },
+          {
+            "question": "Can I pay in installments?",
+            "answer": "We can offer payment plans. Terms are agreed in each project proposal; there is no single financing arrangement for every case."
+          },
+          {
+            "question": "How long does it take and what do I need to provide?",
+            "answer": "Our projects usually take 2 to 5 weeks, depending on the solution. We need information about your business, its processes and the current bottleneck. The specific timeline is agreed after discovery."
+          }
+        ]
+      }
+    },
+    "posts": {
+      "cuanto-sale-una-pagina-web-en-argentina-2026": {
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "A simple website at Synttek starts at ARS 250,000. Before sending a proposal, we need to understand what you need it for. A landing page receiving campaign traffic and a system distributing leads to sellers solve different jobs."
+          },
+          {
+            "type": "heading",
+            "text": "Starting prices, not fixed packages"
+          },
+          {
+            "type": "paragraph",
+            "text": "Landing page or simple website: from ARS 250,000. Ecommerce: from ARS 600,000. Custom software: from ARS 800,000. AI agents are quoted individually according to tasks, connections and the work they are intended to save."
+          },
+          {
+            "type": "paragraph",
+            "text": "We do not publish a separate corporate website rate without knowing its pages and functions. If you need more than a simple website, we define that scope before setting the quote. These are our own reference prices and are confirmed in the proposal."
+          },
+          {
+            "type": "heading",
+            "text": "What can change the quote"
+          },
+          {
+            "type": "paragraph",
+            "text": "The number of pages, a catalog or store, the ability to update information and connections to other systems change the work. To compare proposals, ask for clarity on what each includes and what counts as an extension."
+          },
+          {
+            "type": "heading",
+            "text": "Two cases that explain why we diagnose first"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cari Turismo needed a digital presence to show its offers in Villa Carlos Paz. We worked on the brand and website and continue advising on Meta Ads campaigns. The first need was visibility and presenting the offer."
+          },
+          {
+            "type": "paragraph",
+            "text": "Infoprepaga already had inquiries but managed the business through Excel and manual processes. We developed a system where leads from Meta campaigns and landing pages are entered and assigned automatically to sellers. Quoting only a website would not have solved that work."
+          },
+          {
+            "type": "heading",
+            "text": "Timing, support and payment options"
+          },
+          {
+            "type": "paragraph",
+            "text": "Our projects usually take 2 to 5 weeks, depending on the solution. The specific timeline is agreed after discovery. The client provides business information and we support development from start to finish."
+          },
+          {
+            "type": "paragraph",
+            "text": "After delivery, we include a free month of maintenance to check operation and resolve issues in the delivered work. If the initial investment is difficult, we can offer payment plans, with terms agreed for each project."
+          },
+          {
+            "type": "heading",
+            "text": "What we need to prepare your proposal"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tell us what your business does, where inquiries arrive and what holds you back. If you already have a website or a working spreadsheet, explain how you use it. That information helps us separate visibility problems from operational ones and propose the first step."
+          },
+          {
+            "type": "serviceLink",
+            "slug": "desarrollo-web",
+            "label": "See how we approach your business website"
+          },
+          {
+            "type": "serviceLink",
+            "slug": "software-a-medida",
+            "label": "See our custom software approach"
+          }
+        ],
+        "title": "How much a website costs in Argentina: Synttek prices in 2026",
+        "excerpt": "Our starting prices: landing pages from ARS 250,000 and ecommerce from ARS 600,000. What we review before quoting and how scope changes the work.",
+        "dek": "These are Synttek reference prices as of December 2026, not an average across agencies. The final price comes from the problem we will solve and the agreed scope.",
+        "titleAccent": "website",
+        "tags": [
+          "Synttek",
+          "Our experience",
+          "Business"
+        ]
+      },
+      "necesito-una-web-para-mi-negocio": {
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "When someone asks us for a website, the first meeting is about understanding the business. We ask where it stands, what holds it back, which tasks take time and why they think it happens. The answer changes the solution we propose."
+          },
+          {
+            "type": "heading",
+            "text": "When a website is a good first step"
+          },
+          {
+            "type": "paragraph",
+            "text": "If people can only learn about you through posts or by messaging on WhatsApp, a website can gather the information they need before inquiring. Your offer, who you work with and how to proceed should be understandable without your explanation in every chat."
+          },
+          {
+            "type": "paragraph",
+            "text": "At Cari Turismo, the initial problem was a lack of digital presence. We worked on its brand and website to present its travel offers in Villa Carlos Paz. It now appears on Google for its activity. We continue supporting Cari with Meta Ads advice to seek leads matched to its packages."
+          },
+          {
+            "type": "paragraph",
+            "text": "That case shows a concrete sequence: build a presence, then keep working on acquisition. It is not a guarantee of Google rankings or sales for any business publishing a website."
+          },
+          {
+            "type": "heading",
+            "text": "When to look at internal operations"
+          },
+          {
+            "type": "paragraph",
+            "text": "Infoprepaga had a different problem. Lead entry, assignment to sellers, reporting and follow-up were managed manually in Excel. The priority was organizing that operation."
+          },
+          {
+            "type": "paragraph",
+            "text": "We developed a system where contacts from Meta and its landing pages are entered and assigned automatically. The observed change is less manual work and less exposure to entry and distribution errors. If inquiries already arrive but your team spends time administering them, review that before investing in another page."
+          },
+          {
+            "type": "heading",
+            "text": "Which website makes sense to build"
+          },
+          {
+            "type": "paragraph",
+            "text": "A landing page can focus on an offer and a contact step. A larger website can explain several services. Ecommerce needs to support online sales. An internal system organizes team work. The choice depends on the task you need solved and can be combined in stages."
+          },
+          {
+            "type": "heading",
+            "text": "What to prepare for the first meeting"
+          },
+          {
+            "type": "paragraph",
+            "text": "Bring information about what you sell, how people find you and what happens between an inquiry arriving and being handled. A recent example of a lost opportunity or repeated task helps. The goal is to understand the problem before choosing a tool."
+          },
+          {
+            "type": "paragraph",
+            "text": "As a reference, a landing page or simple website at Synttek starts at ARS 250,000. Projects usually take 2 to 5 weeks depending on scope, with support through delivery and a free month of maintenance. We can discuss a payment plan if the initial investment is difficult."
+          },
+          {
+            "type": "serviceLink",
+            "slug": "desarrollo-web",
+            "label": "Tell us what your website needs to solve"
+          },
+          {
+            "type": "serviceLink",
+            "slug": "software-a-medida",
+            "label": "Learn about our custom systems work"
+          }
+        ],
+        "title": "I need a business website: what we review before building it",
+        "excerpt": "How we distinguish a digital presence problem from an operational one, using Cari Turismo and Infoprepaga and the questions from our discovery process.",
+        "dek": "Many established businesses run through Instagram, WhatsApp or a spreadsheet. To choose the next step, we need to know where opportunities or time are being lost.",
+        "titleAccent": "business website",
+        "tags": [
+          "Synttek",
+          "Our experience",
+          "Business"
+        ]
+      },
+      "como-automatizar-consultas-whatsapp-negocio": {
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "The initial question at Synttek is what takes time today. It may be replying, entering a contact, deciding who handles it or finding the conversation again for follow-up. Automating replies without organizing the other steps can leave the main problem untouched."
+          },
+          {
+            "type": "heading",
+            "text": "First, reconstruct the path of an inquiry"
+          },
+          {
+            "type": "paragraph",
+            "text": "In the meeting, we need to know where the contact comes from, where it is stored, how it is assigned and what happens next. We ask for a real example because a campaign bringing inquiries and a team unable to manage them require reviewing different things."
+          },
+          {
+            "type": "paragraph",
+            "text": "To prepare a support workflow, list repeated questions, the information required to answer and the cases a person needs to handle. A price inquiry, a complaint and a negotiation should not be treated as the same task."
+          },
+          {
+            "type": "heading",
+            "text": "Infoprepaga: what we have already automated"
+          },
+          {
+            "type": "paragraph",
+            "text": "Infoprepaga managed the business through Excel and manual entry, assignment, reporting and follow-up. We developed a custom system where leads from Meta campaigns and its landing pages are entered and assigned automatically to sellers."
+          },
+          {
+            "type": "paragraph",
+            "text": "The system saves tasks previously done manually and reduces exposure to entry and distribution errors. We do not have a published measurement of hours saved to present as a quantified result."
+          },
+          {
+            "type": "heading",
+            "text": "What is planned for WhatsApp"
+          },
+          {
+            "type": "paragraph",
+            "text": "The planned next stage for Infoprepaga is internal sales agents handling WhatsApp and helping with prospecting. That part is still planned development, not a completed implementation."
+          },
+          {
+            "type": "paragraph",
+            "text": "The distinction matters when evaluating a proposal: automating lead recording and distribution differs from giving an agent access to information and the ability to act in a conversation. Each scope must be defined and reviewed against real cases."
+          },
+          {
+            "type": "heading",
+            "text": "When to use rules and when to evaluate AI"
+          },
+          {
+            "type": "paragraph",
+            "text": "If the job is entering data and assigning it by a known rule, it may not need AI. If it requires interpreting questions or consulting business information, we evaluate an agent. We also define what should happen when information is missing or a question needs human judgment."
+          },
+          {
+            "type": "heading",
+            "text": "How to start with your business"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tell us which channels you use, which tasks repeat and where inquiries get stuck. We review the current situation and propose the first process to solve. Agents are quoted by scope; we do not promise hours saved without understanding and measuring the work."
+          },
+          {
+            "type": "serviceLink",
+            "slug": "automatizaciones",
+            "label": "Review what to automate first"
+          },
+          {
+            "type": "serviceLink",
+            "slug": "software-a-medida",
+            "label": "See how we organize lead management"
+          }
+        ],
+        "title": "How to automate WhatsApp inquiries: start with the process",
+        "excerpt": "What to organize before adding an agent: lead entry, assignment and follow-up. What is implemented at Infoprepaga and its planned next stage.",
+        "dek": "If the team copies inquiries into Excel and distributes them manually, replying is only part of the job. Before automating WhatsApp, we need to understand that full process.",
+        "titleAccent": "WhatsApp inquiries",
+        "tags": [
+          "Synttek",
+          "Our experience",
+          "Business"
+        ]
+      },
+      "agente-ia-para-negocios-argentina": {
+        "body": [
+          {
+            "type": "paragraph",
+            "text": "I am Nicolás Espin, Synttek founder and full-stack developer. When evaluating an agent for a business, we start with the task: what repeats, what information it needs and which action it should perform. We already have concrete applications in our own operation."
+          },
+          {
+            "type": "heading",
+            "text": "How we use AI in the Synttek CRM"
+          },
+          {
+            "type": "paragraph",
+            "text": "Our CRM uses AI for notifications, data entry, research and planning messages to leads. These are tasks within the sales process: gathering information and preparing the next contact with more context."
+          },
+          {
+            "type": "paragraph",
+            "text": "That does not mean every business should copy our CRM. First, review where its data comes from, what the team does with it and which task makes sense to delegate. The tool needs to fit the operation."
+          },
+          {
+            "type": "heading",
+            "text": "A marketing team coordinated through Telegram"
+          },
+          {
+            "type": "paragraph",
+            "text": "We also have an agent team that researches competitors, plans content, prepares posts and carousels and publishes them automatically to social media. The process is activated from a Telegram message."
+          },
+          {
+            "type": "paragraph",
+            "text": "This is an internal Synttek use, not a promise that an agent can solve any marketing task. For a client implementation, we need to agree channels, brand information, allowed actions and the human review needed before publishing."
+          },
+          {
+            "type": "heading",
+            "text": "Automation and agents are not the same scope"
+          },
+          {
+            "type": "paragraph",
+            "text": "At Infoprepaga, we built a system where leads from Meta campaigns and landing pages are entered and assigned automatically to sellers. That work is already implemented. It can be described as operational automation without claiming an AI conversation capability we have not yet delivered."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sales agents to handle WhatsApp and prospect contacts are a planned next stage for that business. Separating what works today from what is planned makes project expectations clear."
+          },
+          {
+            "type": "heading",
+            "text": "What we need to know before quoting"
+          },
+          {
+            "type": "paragraph",
+            "text": "We meet to understand where the business stands, what holds it back and which task takes time. Then we define the information the agent needs, the systems it should use and how far it can act. If rules solve the process, AI is not compulsory."
+          },
+          {
+            "type": "paragraph",
+            "text": "The quote is individual because the work and intended savings differ. There is no single rate or number of hours recovered that applies to everyone. To evaluate results, we propose starting with the tasks and the time they require today."
+          },
+          {
+            "type": "paragraph",
+            "text": "We support development through delivery and include a free month of maintenance to check operation and resolve issues. Scope and timing are agreed after discovery."
+          },
+          {
+            "type": "serviceLink",
+            "slug": "automatizaciones",
+            "label": "Learn about our automation and agent work"
+          },
+          {
+            "type": "serviceLink",
+            "slug": "software-a-medida",
+            "label": "Organize operations before adding agents"
+          }
+        ],
+        "title": "AI agents for businesses: how we use them at Synttek",
+        "excerpt": "Our experience with AI in the CRM and a marketing agent team coordinated through Telegram. What to review before applying it to another business.",
+        "dek": "We use AI in our operation for research, planning and marketing. That experience helps explain the work we delegate and why each business needs its own scope.",
+        "titleAccent": "AI agents",
+        "tags": [
+          "Synttek",
+          "Our experience",
+          "Business"
+        ]
+      }
+    },
+    "author": {
+      "role": "Founder · Full stack",
+      "bio": "I am Nicolás Espin, Synttek founder and full-stack developer. I work with established businesses that need a website, organized operations or task automation. These articles draw on client discovery and the systems we build and use."
+    },
+    "cari": {
+      "short": "Brand and website giving Cari Turismo a digital presence in Villa Carlos Paz, with ongoing advice on Meta Ads campaigns.",
+      "long": "Cari Turismo needed visibility and a way to present its travel packages. We worked on its brand and website in Villa Carlos Paz. It now appears on Google for its activity, and we continue advising its Meta Ads campaigns to seek inquiries better matched to its offers. The website organizes excursions and WhatsApp entry points around the experience each person is considering.",
+      "heroTitle": "From no digital presence to showing its travel offers",
+      "heroDescription": "The brand and website were the first step toward presenting Cari Turismo in Villa Carlos Paz. Today, we continue supporting acquisition with Meta Ads advice.",
+      "context": "Cari initially lacked a digital presence. Before building the website, we needed to understand how to present its business and travel offers in Villa Carlos Paz.",
+      "challenge": "Introduce the agency and give each offer enough information before starting a conversation. The brand and website needed to present the business, beyond a list of excursions.",
+      "strategy": "We worked on the brand and web presence as the first stage. We organized experiences in their own context, with WhatsApp access from the offer being viewed. Sales support continues through Meta Ads advice.",
+      "results": "Cari Turismo now has a brand and website to present its offers and appears on Google for its activity in Carlos Paz. We continue advising on Meta Ads campaigns aimed at inquiries better matched to its packages."
     }
   }
 }

@@ -1,0 +1,189 @@
+{
+  "externalRequestsBlocked": true,
+  "results": [
+    {
+      "path": "/es/servicios/software-a-medida",
+      "width": 390,
+      "title": "Software a medida para salir de Excel",
+      "overflow": false,
+      "heading": {
+        "x": 16,
+        "right": 374,
+        "width": 358
+      }
+    },
+    {
+      "path": "/es/servicios/software-a-medida",
+      "width": 1440,
+      "title": "Software a medida para salir de Excel",
+      "overflow": false,
+      "heading": {
+        "x": 96,
+        "right": 865.15625,
+        "width": 769.15625
+      }
+    },
+    {
+      "path": "/es/servicios/desarrollo-web",
+      "width": 390,
+      "title": "Una web para que te conozcan fuera de Instagram",
+      "overflow": false,
+      "heading": {
+        "x": 16,
+        "right": 374,
+        "width": 358
+      }
+    },
+    {
+      "path": "/es/servicios/desarrollo-web",
+      "width": 1440,
+      "title": "Una web para que te conozcan fuera de Instagram",
+      "overflow": false,
+      "heading": {
+        "x": 96,
+        "right": 865.15625,
+        "width": 769.15625
+      }
+    },
+    {
+      "path": "/es/blogs/agente-ia-para-negocios-argentina",
+      "width": 390,
+      "title": "Agentes de IA para negocios: cómo los usamos en Synttek",
+      "overflow": false,
+      "heading": {
+        "x": 16,
+        "right": 374,
+        "width": 358
+      }
+    },
+    {
+      "path": "/es/blogs/agente-ia-para-negocios-argentina",
+      "width": 1440,
+      "title": "Agentes de IA para negocios: cómo los usamos en Synttek",
+      "overflow": false,
+      "heading": {
+        "x": 96,
+        "right": 992,
+        "width": 896
+      }
+    },
+    {
+      "path": "/es/sobre-nosotros",
+      "width": 390,
+      "title": "No somos una agencia más.\nSomos el equipo que diagnostica\nqué necesita tu negocio\ny lo construye.",
+      "overflow": false,
+      "heading": {
+        "x": 16,
+        "right": 374,
+        "width": 358
+      }
+    },
+    {
+      "path": "/es/sobre-nosotros",
+      "width": 1440,
+      "title": "No somos una agencia más.\nSomos el equipo que diagnostica\nqué necesita tu negocio\ny lo construye.",
+      "overflow": false,
+      "heading": {
+        "x": 96,
+        "right": 992,
+        "width": 896
+      }
+    },
+    {
+      "locale": "es",
+      "errors": []
+    },
+    {
+      "path": "/en/services/software-a-medida",
+      "width": 390,
+      "title": "Custom software beyond spreadsheets",
+      "overflow": false,
+      "heading": {
+        "x": 16,
+        "right": 374,
+        "width": 358
+      }
+    },
+    {
+      "path": "/en/services/software-a-medida",
+      "width": 1440,
+      "title": "Custom software beyond spreadsheets",
+      "overflow": false,
+      "heading": {
+        "x": 96,
+        "right": 865.15625,
+        "width": 769.15625
+      }
+    },
+    {
+      "path": "/en/services/desarrollo-web",
+      "width": 390,
+      "title": "A website customers can find beyond Instagram",
+      "overflow": false,
+      "heading": {
+        "x": 16,
+        "right": 374,
+        "width": 358
+      }
+    },
+    {
+      "path": "/en/services/desarrollo-web",
+      "width": 1440,
+      "title": "A website customers can find beyond Instagram",
+      "overflow": false,
+      "heading": {
+        "x": 96,
+        "right": 865.15625,
+        "width": 769.15625
+      }
+    },
+    {
+      "path": "/en/blogs/agente-ia-para-negocios-argentina",
+      "width": 390,
+      "title": "AI agents for businesses: how we use them at Synttek",
+      "overflow": false,
+      "heading": {
+        "x": 16,
+        "right": 374,
+        "width": 358
+      }
+    },
+    {
+      "path": "/en/blogs/agente-ia-para-negocios-argentina",
+      "width": 1440,
+      "title": "AI agents for businesses: how we use them at Synttek",
+      "overflow": false,
+      "heading": {
+        "x": 96,
+        "right": 992,
+        "width": 896
+      }
+    },
+    {
+      "path": "/en/about",
+      "width": 390,
+      "title": "We're not just another agency.\nWe're the team that diagnoses\nwhat your business needs\nand builds it.",
+      "overflow": false,
+      "heading": {
+        "x": 16,
+        "right": 374,
+        "width": 358
+      }
+    },
+    {
+      "path": "/en/about",
+      "width": 1440,
+      "title": "We're not just another agency.\nWe're the team that diagnoses\nwhat your business needs\nand builds it.",
+      "overflow": false,
+      "heading": {
+        "x": 96,
+        "right": 992,
+        "width": 896
+      }
+    },
+    {
+      "locale": "en",
+      "errors": []
+    }
+  ]
+}

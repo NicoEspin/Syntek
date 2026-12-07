@@ -90,6 +90,7 @@ export default async function BlogsPage({ params }) {
         url: getCanonicalUrl(locale, `/blogs/${post.slug}`),
         image: `${SITE_ORIGIN}${post.image.src}`,
         datePublished: post.date,
+        dateModified: post.updatedAt ?? post.date,
         authorName: post.author.name,
         articleSection: post.category,
         keywords: post.tags,

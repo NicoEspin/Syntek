@@ -242,7 +242,12 @@ export default function PostDetail({ post, relatedPosts, locale, shareUrl }) {
                 className="rounded-full border border-white/10 object-cover"
               />
               <div>
-                <div className="text-sm font-medium text-white">{post.author.name}</div>
+                <a
+                  href={post.author.url}
+                  className="text-sm font-medium text-white underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary1"
+                >
+                  {post.author.name}
+                </a>
                 <div className="mt-0.5 font-mono text-[11px] tracking-wide text-white/40">
                   {authorRole}
                 </div>

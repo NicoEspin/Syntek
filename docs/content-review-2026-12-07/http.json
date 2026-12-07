@@ -1,0 +1,467 @@
+{
+  "sitemapURLs": 66,
+  "checks": [
+    {
+      "path": "/es",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/blogs",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/servicios",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/sobre-nosotros",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/contacto",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/privacidad",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/villa-carlos-paz",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/cordoba",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/servicios/desarrollo-web",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/es/servicios/landing-pages",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/es/servicios/software-a-medida",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/es/servicios/automatizaciones",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/es/servicios/ecommerce",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/es/servicios/branding",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects/hotel-california",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects/viajes-cordoba",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects/thumblify",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects/cari-turismo",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects/ranch-vcp",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects/juicy-branding",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects/gretta-redes",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects/muros-redes",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects/alquileres-carlos-paz",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects/constructora-software",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects/synttek-leads-engine",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/projects/portfolio-nicolas-espin",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/blogs/cuanto-sale-una-pagina-web-en-argentina-2026",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/es/blogs/necesito-una-web-para-mi-negocio",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/es/blogs/diseno-para-redes-sociales",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/blogs/como-automatizar-consultas-whatsapp-negocio",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/es/blogs/que-es-una-landing-page",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/es/blogs/agente-ia-para-negocios-argentina",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/en",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/blogs",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/services",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/about",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/contact",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/privacy",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/villa-carlos-paz",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/cordoba",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/services/desarrollo-web",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/en/services/landing-pages",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/en/services/software-a-medida",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/en/services/automatizaciones",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/en/services/ecommerce",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/en/services/branding",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects/hotel-california",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects/viajes-cordoba",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects/thumblify",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects/cari-turismo",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects/ranch-vcp",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects/juicy-branding",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects/gretta-redes",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects/muros-redes",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects/alquileres-carlos-paz",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects/constructora-software",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects/synttek-leads-engine",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/projects/portfolio-nicolas-espin",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/blogs/cuanto-sale-una-pagina-web-en-argentina-2026",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/en/blogs/necesito-una-web-para-mi-negocio",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/en/blogs/diseno-para-redes-sociales",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/blogs/como-automatizar-consultas-whatsapp-negocio",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    },
+    {
+      "path": "/en/blogs/que-es-una-landing-page",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": false
+    },
+    {
+      "path": "/en/blogs/agente-ia-para-negocios-argentina",
+      "status": 200,
+      "canonical": true,
+      "h1": 1,
+      "updatedContent": true
+    }
+  ]
+}

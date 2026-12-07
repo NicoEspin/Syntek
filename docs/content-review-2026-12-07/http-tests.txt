@@ -1,0 +1,19 @@
+✔ root redirect preserves negotiation and query string (59.6758ms)
+✔ the proxy canonicalizes the apex host without dropping the query (7.2484ms)
+✔ es: HTML, Markdown and HEAD coexist at the canonical URL (61.4124ms)
+✔ es: trust pages are indexable, linked and localized (33.1765ms)
+✔ en: HTML, Markdown and HEAD coexist at the canonical URL (54.7667ms)
+✔ en: trust pages are indexable, linked and localized (31.9246ms)
+✔ missing pages and collection IDs retain HTTP 404 (314.9052ms)
+✔ an HTTP request without an Accept header defaults to HTML (6.0123ms)
+✔ mixed preferences, wildcards and unacceptable content work over HTTP (41.3273ms)
+✔ preserves the service alias, Flight, prefetch, Server Action requests and assets (32.5148ms)
+✔ discovery links resolve and sitemap entries are canonical and indexable (422.0637ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1150.4916
